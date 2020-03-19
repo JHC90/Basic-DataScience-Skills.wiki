@@ -12,9 +12,9 @@ Standardabweichung = Maß wie verteilt die Daten sind. Durchschnittliche Abweich
 ist die quadrierte Standardabweichung
 
 # Ko-Varianz bzw Korrelation
-Std & Varianz dienen nur für die Darstellung von jeweils einem Feature. Wollen wir nun eine Ähnlichkeit zwischen zwei Variablen feststellen brauchen wir die Kovarianz
-bei poisitiver Kovarianz = nehmen die Variabelen gemeinsam zu
-bei negativer Kovarianz = nehmen die Variabelen vice versa zu und ab
+Std & Varianz dienen nur für die Darstellung von jeweils einem Feature. Wollen wir nun eine Ähnlichkeit zwischen zwei Variablen feststellen brauchen wir die Kovarianz<br>
+bei poisitiver Kovarianz = nehmen die Variabelen gemeinsam zu<br>
+bei negativer Kovarianz = nehmen die Variabelen vice versa zu und ab<br>
 
 
 
