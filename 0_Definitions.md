@@ -2,10 +2,10 @@ n = Anzahl Instanzen = Zeilen<br>
 i = anzahl für n || bspw die 2te beoabachtung = i = 2<br>
 n = Anzahl Feature = Spalten<br>
 i = anzahl für n || bspw die 2te beoabachtung = i = 2<br>
-β = Koeffizienten (´Regression)
-β0 = Interzept(y-Achse schnitt // x = 0)
-β1..n = Steigung / Slope || die werden geschätzt
-
+β = Koeffizienten (´Regression)<br>
+β0 = Interzept(y-Achse schnitt // x = 0)<br>
+β1..n = Steigung / Slope || die werden geschätzt<br>
+<br>
 
 
 training | Auf diesen Daten wird der Algorithmus trainiert<br>
