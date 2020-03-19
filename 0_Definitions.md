@@ -5,7 +5,9 @@ i = anzahl für n || bspw die 2te beoabachtung = i = 2<br>
 β = Koeffizienten (´Regression)<br>
 β0 = Interzept(y-Achse schnitt // x = 0)<br>
 β1..n = Steigung / Slope || die werden geschätzt<br>
-<br>
+residual = eine Abweichung eines predikteten Werte gegenüber der Realität<br>
+ɛ = Fehlerwert einer Schätzung (Umrechnung via aller Residuals usw)​
+
 
 
 training | Auf diesen Daten wird der Algorithmus trainiert<br>
