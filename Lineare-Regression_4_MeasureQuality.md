@@ -7,9 +7,15 @@ ergo geht es hier um ein Supervised Problem. Die Abstände = Fehlerwerte(im bild
 
 
 * MSE = Mean Squared error<br>
-* oder der RMSE = Rooted Mean Squared Error<br>
+** Train MSE &RMSE= Soll minimiert werden. Jedoch overfittet das Modell dadurch entlang der Testdaten, nicht notgedrunger das Modell mit dem niedrigsten trainMSE = das Model mit den Geringsten TestMSE <= das soll letztlich minimiert werden => Split in train & testdaten || je komplexer das Modell desto näher passt sich das Modell an die Trainingsdaten an => man muss den Sweet-Spot finden an dem Das modell nicht zu sehr an die Trainingsdaten fittet & zeitgleich der Test MSE minimiert wird
+** Test MSE&RMSE = Soll soweit wie möglich minimiert werden
+* RMSE = Rooted Mean Squared Error<br>
 
-Take-Away
+Anwendungsrezept in ML<br>
+Normalerweise wird ein Modell auf den Trainingsdaten trainiert. Wir interessieren uns jedoch in erster Linie für die Performance (gemessen am RMSE bzw MSE) des Modelles auf den Testdaten. [Erklräung test Train Valdiation](https://github.com/JHC90/Basic-DataScience-Skills/wiki/0_Definitions)
+
+<br>
+Take-Away<br>
 RMSE & MSE sollen so niedrig wie möglich sein
 
 
