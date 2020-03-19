@@ -7,5 +7,11 @@ in der einfachen klassischen regression gilt die Formel:
 Ŷ = vorhergesagter wert<br>
 Y = tatsächlicher Wert<br>
 ɛ = Fehlerwert random besteht aus:<br>
-* reducible Error
-* irreducible Error
+* reducible Error<br>
+berbessern duch tuning = besseres Modell, das hat im Grunde nichts mit dem konkreten ɛ zu tun, durch die neue auswahl eines modelles kann ich ein neues ɛ erhalten, das somit eben besser oder schlechter sein kann.
+
+* irreducible Error<br>
+Der Teil des Fehlers, der nicht vorhergesagt werden kann. das ist konkret ɛ. Wird normalerweise >0 sein. Liegt daran dass im Modell feature fehlen, die einfach nicht vorhanden sind. 
+
+
+Ziel ist es grundsätzlich den reducible Error soweit als möglich zu verringern.
