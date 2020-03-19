@@ -6,7 +6,7 @@ i = anzahl für n || bspw die 2te beoabachtung = i = 2<br>
 β0 = Interzept(y-Achse schnitt // x = 0)<br>
 β1..n = Steigung / Slope || die werden geschätzt<br>
 residual = eine Abweichung eines predikteten Werte gegenüber der Realität<br>
-ɛ = Fehlerwert einer Schätzung (Umrechnung via aller Residuals usw), der mittelwert liegt bei dem Fehler bei 0​<br>
+ɛ = Irreducible Error = Fehlerwert einer Schätzung (Umrechnung via aller Residuals usw), der mittelwert liegt bei dem Fehler bei 0​<br>
 λ = Eigenvalues bzw Tuningpaprameter
 
 
