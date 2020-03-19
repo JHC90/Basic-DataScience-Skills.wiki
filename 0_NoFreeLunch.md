@@ -1,0 +1,1 @@
+Besagt dass es keinen "Allzweck" Algorithmus gibt, je nach Datenlage kann ein Algorithmus besser als ein anderer Funktionieren.
