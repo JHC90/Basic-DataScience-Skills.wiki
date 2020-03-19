@@ -6,6 +6,6 @@ in der einfachen klassischen regression gilt die Formel:
 <i>^f</i> = die geschätzte Funktion<br>
 Ŷ = vorhergesagter wert<br>
 Y = tatsächlicher Wert<br>
-ɛ = Fehlerwert random besteht aus<br>
+ɛ = Fehlerwert random besteht aus:<br>
 * reducible Error
 * irreducible Error
