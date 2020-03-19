@@ -1,0 +1,2 @@
+# P-Value
+Der P-Value gibt aufschluss wie sehr die Daten miteinander korrelieren. Der P-Wert soll so niedrig wie möglich sein. Je niedriger ein p-Wert desto eher erklärt dieses Feature das Target. Daumenregel: P-Wert eines feature soll kleiner als 0.05 sein.
