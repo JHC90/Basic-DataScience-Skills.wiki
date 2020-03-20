@@ -2,7 +2,8 @@
 <hr><hr>
 
 ## Ziel von K-Means
-Versucht bei der Zuordnung der Punkte zu den Clustern die Distant zum eigenen Zentroid zu minimieren & die Distanz zu den anderen Zentroiden zu maximieren. Unter dieser <a href="https://www.naftaliharris.com/blog/visualizing-k-means-clustering/">Webseite</a>ist eine sau gute interaktive veranschaulichung.
+unsupervised Modell. 
+Versucht bei der Zuordnung der Punkte zu den Clustern die Distanz zum eigenen Zentroid zu minimieren & die Distanz zu den anderen Zentroiden zu maximieren. Unter dieser <a href="https://www.naftaliharris.com/blog/visualizing-k-means-clustering/">Webseite</a> ist eine sau gute interaktive veranschaulichung.
 
 <hr><hr>
 
