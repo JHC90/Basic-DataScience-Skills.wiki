@@ -2,7 +2,9 @@
 Identifikation identischer/Homogener Datengruppen => unsupervised Learning. 
 
 ## Bsp Anwendung:
-bei Cusotmer-Segementation
+* Cusotmer-Segementation
+* Cusotmer-Segementation
+
 
 ## Clustering Algorithmen:<br>
 K-Mean => via Distanz (euklid bzw Manhatten)<br>
