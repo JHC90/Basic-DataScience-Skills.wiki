@@ -54,5 +54,6 @@ bsp: welches Auto hat die besten werte
     <td>A special case of categorical data with just two categories of values (0/1,
 true/false).</td>
   </tr>
+<td>Frage Männlich / Weiblich</td>
 </table>
 
