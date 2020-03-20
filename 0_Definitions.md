@@ -8,6 +8,13 @@ i = anzahl für n || bspw die 2te beoabachtung = i = 2<br>
 residual = eine Abweichung eines predikteten Werte gegenüber der Realität<br>
 ɛ = Irreducible Error = Fehlerwert einer Schätzung (Umrechnung via aller Residuals usw), der mittelwert liegt bei dem Fehler bei 0​<br>
 λ = Eigenvalues bzw Tuningpaprameter
+Dataframe = Tabelle, rectangula
+
+x = Predictor, features, Sample, row
+y = Response, target
+
+row = Zeile, 
+Sample = Collection of rows
 
 
 
