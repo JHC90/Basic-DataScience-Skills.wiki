@@ -37,10 +37,38 @@ below the sorted data</td>
 values.</td>
         <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_TrimmedMEAN.PNG"></td>
     </tr>
+
+    <tr>
+        <td>Harmonisches Mittel</td>
+        <td></td>
+        <td>Das harmonische Mittel ist eine Kennzahl, welche in Abhängigkeit von einer weiteren Einheit steht. (bspw. Geschwindigkeiten = Zeit / Strecke)</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Modalwert</td>
+        <td>Modus</td>
+        <td>Der Modalwert ist der Wert, der in einer Datenreihe am häufigsten vorkommt. Er kann bei der Verteilung bzw. Zuordnung von Gewichten von Bedeutung sein. </td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Max.- Min Wert</td>
+        <td></td>
+        <td>Als das wohl einfachste Lagemaß sind größten und kleinsten Werte als Maximum und Minimum zu listen. Diese Werte sind Ausreißer-sensitiv.</td>
+        <td></td>
+    </tr>
     <tr>
         <td>Robust</td>
         <td>resistant</td>
         <td>Non sensetive to robust values</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Quantil</td>
+        <td>extreme Value</td>
+        <td>Eine weitere Art Daten darzustellen ist mittels von Quantilen. Quantile sind die Aufteilung von aufsteigenden Datenserien in gleich große Blöcke. Für die Vereinfachung an dieser Stelle beschreiben wir lediglich Quartile; hierbei werden die Daten in 4 gleich große Blöcke aufgeteilt (vgl. Median = 2. Quartil). Jede Schnittfläche die hierbei entsteht nennt man Percentil.  
+An dieser Stelle empfiehlt es sich nochmals die Beschreibung von Boxplots im Kapitel „Visualisierungen“ zu betrachten. 
+Mit den Methoden der Quartile und der grafischen Veranschaulichung durch Boxplots lässt sich nun auch der Begriff Ausreißer beschreiben. Wenn wir den Begriff Interquartilsabstand (IQR) als die Spannweite zwischen dem ersten und dritten Quartil definieren, so sind Werte welche den Schwellwert von „Quartil 3 + 1,5 IQR“ überschreiten als Ausreißer zu betrachten.
+</td>
         <td></td>
     </tr>
     <tr>
