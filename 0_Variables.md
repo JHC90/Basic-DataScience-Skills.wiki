@@ -15,22 +15,33 @@ key-Terms for Data-Types
 
 <table style="width:100%">
   <tr>
-    <th>Command</th>
-    <th>Umsetzung</th>
-    <th> mögliche Parameter</th>
+    <th>Bezeichnung</th>
+    <th>Synonyme</th>
+    <th>Beschreibung</th>
   </tr>
   <tr>
-    <td>docker container top <mark>ContainerName</mark> </mark></td>
-    <td>zeigt die laufenden Prozesse in einem contaner </td>
-    <td></td>
+    <td>Continious</td>
+    <td>interval, float, numeric</td>
+    <td>Data that can take on any value in an interval.</td>
   </tr>
    <tr>
-    <td>docker container instpect <mark>ContainerName</mark> </mark></td>
-    <td>liefert ein JSON array über den laufenden Container retour </td>
-    <td></td>
+    <td>Discrete</td>
+    <td>integer, count</td>
+    <td>integer, count</td>
   </tr>
-   <tr>
-    <td>docker container stats <mark>ContainerName</mark> </mark></td>
-    <td>liefert live Infomration über die Ressourcen des Containers </td>
-    <td>hier muss nicht notgedrungen ein containername mitgegeben werden, da hier </td>
+  <tr>
+    <td>Categorical</td>
+    <td>enums, enumerated, factors, nominal, polychotomous</td>
+    <td>Data that can take on only a specific set of values representing a set of possible categories</td>
+  </tr>
+<tr>
+    <td>Binary</td>
+    <td>dichotomous, logical, indicator, boolean</td>
+    <td>A special case of categorical data with just two categories of values (0/1,
+true/false).</td>
+  </tr>
+<tr>
+    <td>Ordinal</td>
+    <td>ordered factor</td>
+    <td>Categorical data that has an explicit ordering</td>
   </tr>
