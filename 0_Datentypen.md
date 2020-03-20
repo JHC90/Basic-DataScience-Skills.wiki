@@ -53,7 +53,6 @@ bsp: welches Auto hat die besten werte
         <td>Categorical data that has an explicit ordering. Hat aber keine Skalierung.</td>
         <td>beispiel in einem Fragebogen: selten, manchmal, oft</td>
     </tr>
-
     <tr>
         <td>Binary</td>
         <td>dichotomous, logical, indicator, boolean</td>
