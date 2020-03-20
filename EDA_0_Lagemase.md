@@ -28,14 +28,14 @@
         <td>truncated mean</td>
         <td>The value such that one-half of the sum of the weights lies above and
 below the sorted data</td>
-        <td></td>
+        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_WeightedMean.PNG"></td>
     </tr>
     <tr>
         <td>Trimmed mean</td>
-        <td>dichotomous, logical, indicator, boolean</td>
+        <td></td>
         <td>The average of all values after dropping a fixed number of extreme
 values.</td>
-        <td>Frage Männlich / Weiblich</td>
+        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_TrimmedMEAN.PNG"></td>
     </tr>
     <tr>
         <td>Robust</td>
