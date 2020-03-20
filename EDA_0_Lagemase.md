@@ -37,7 +37,6 @@ below the sorted data</td>
 values.</td>
         <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_TrimmedMEAN.PNG"></td>
     </tr>
-
     <tr>
         <td>Harmonisches Mittel</td>
         <td></td>
