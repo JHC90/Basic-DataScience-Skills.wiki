@@ -78,7 +78,26 @@ Mit den Methoden der Quartile und der grafischen Veranschaulichung durch Boxplot
     </tr>
     <tr>
         <td>Neigung von Verteilungen</td>
-        <td>e</td>
+        <td>
+<table class="tg">
+  <tr>
+    <th class="tg-031e">Bedingung</th>
+    <th class="tg-031e">Bezeichnung</th>
+  </tr>
+  <tr>
+    <td class="tg-031e">Modus &gt; Median &gt; arithmetisches Mittel</td>
+    <td class="tg-031e">Linksschief / Rechtssteil</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Modus &lt; Median &lt; arithmetisches Mittel</td>
+    <td class="tg-031e">Rechtsschief /Linkssteil</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Median ~ arithmetisches Mittel</td>
+    <td class="tg-031e">Symmetrisch</td>
+  </tr>
+</table>
+</td>
         <td>Mit der Erkenntnis des arithmetischen Mittels und des Modalwerts lässt sich die Neigung einer Kurve bestimmen – die sogenannte Schiefe. Dazu werden die Daten von dem arithmetischen Mittel und dem Median einer Datenreihe benötigt. </td>
         <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/imgs/NeigungVerteilung.jpg"></td>
     </tr>
