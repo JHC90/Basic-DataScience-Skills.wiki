@@ -33,8 +33,7 @@ below the sorted data</td>
     <tr>
         <td>Trimmed mean</td>
         <td></td>
-        <td>The average of all values after dropping a fixed number of extreme
-values.</td>
+        <td>The average of all values after dropping a fixed number of extreme values. Ist somit etwas robuster</td>
         <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_TrimmedMEAN.PNG"></td>
     </tr>
     <tr>
