@@ -1,3 +1,9 @@
+
+Wichtig für
+* welche Visualisierung
+* welches Modell
+* welche Vorverarbeitung
+
 # Aufteilung nach Quantitativ & Qualitativ
 ## Quantitative / Numeric / Continius
 => häufig Regression (! Vorsich! logistic Regression bspw für Klassifikation )
