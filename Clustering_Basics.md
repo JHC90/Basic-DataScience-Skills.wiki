@@ -3,7 +3,9 @@ Identifikation identischer/Homogener Datengruppen => unsupervised Learning.
 
 ## Bsp Anwendung:
 * Cusotmer-Segementation
-* Cusotmer-Segementation
+* Image segmentation
+* Image/color compression
+* Detecting anomalies or outliers
 
 
 ## <a href="https://scikit-learn.org/stable/modules/clustering.html">Clustering-Algorithmen-Sklearn</a>:<br>
