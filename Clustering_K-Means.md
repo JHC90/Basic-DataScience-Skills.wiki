@@ -17,10 +17,9 @@ schenll<br>
 Skalierbar bei großen Datensätzen<br>
 erster Zentrodi wird smart gewählt<br>
 <br>
-### Pros:<br>
-leicht verständlich<br>
-schenll<br>
-Skalierbar bei großen Datensätzen<br>
-erster Zentrodi wird smart gewählt<br>
+### cons:
+Anzahl K muss vorgegeben werden => Anzahl herausfinden ist eine Challenge<br>
+kann nur lineare Grenzen feststellen // bei nicht linearen fragen ist K-Mean eine blöde Fragestellung<br>
+!!! Outlier-Sensetive<br>
 <hr><hr>
 
