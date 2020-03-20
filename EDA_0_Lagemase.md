@@ -15,7 +15,7 @@
         <td>Weighted mean</td>
         <td>Weighted average</td>
         <td>The sum of all values times a weight divided by the sum of the weights</td>
-        <td></td>
+        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_WeightedMean.PNG"></td>
     </tr>
     <tr>
         <td>median</td>
@@ -28,7 +28,7 @@
         <td>truncated mean</td>
         <td>The value such that one-half of the sum of the weights lies above and
 below the sorted data</td>
-        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_WeightedMean.PNG"></td>
+        <td></td>
     </tr>
     <tr>
         <td>Trimmed mean</td>
@@ -68,12 +68,18 @@ values.</td>
 An dieser Stelle empfiehlt es sich nochmals die Beschreibung von Boxplots im Kapitel „Visualisierungen“ zu betrachten. 
 Mit den Methoden der Quartile und der grafischen Veranschaulichung durch Boxplots lässt sich nun auch der Begriff Ausreißer beschreiben. Wenn wir den Begriff Interquartilsabstand (IQR) als die Spannweite zwischen dem ersten und dritten Quartil definieren, so sind Werte welche den Schwellwert von „Quartil 3 + 1,5 IQR“ überschreiten als Ausreißer zu betrachten.
 </td>
-        <td></td>
+        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/imgs/EDA_Quantile.png"></td>
     </tr>
     <tr>
         <td>Outlier</td>
         <td>extreme Value</td>
         <td>A data value that is very different from most of the data.</td>
         <td></td>
+    </tr>
+    <tr>
+        <td>Neigung von Verteilungen</td>
+        <td>e</td>
+        <td>Mit der Erkenntnis des arithmetischen Mittels und des Modalwerts lässt sich die Neigung einer Kurve bestimmen – die sogenannte Schiefe. Dazu werden die Daten von dem arithmetischen Mittel und dem Median einer Datenreihe benötigt. </td>
+        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/imgs/NeigungVerteilung.jpg"></td>
     </tr>
 </table>
