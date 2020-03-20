@@ -38,14 +38,8 @@ bsp: welches Auto hat die besten werte
   <tr>
     <td>Categorical</td>
     <td>enums, enumerated, factors, nominal, polychotomous</td>
-    <td>Data that can take on only a specific set of values representing a set of possible categories</td>
+    <td>Data that can take on only a specific set of values representing a set of possible categories. Diese Daten können nicht sortiert werden(! vgl in dem Fall Ordinal)</td>
     <td>Animal Classification(Hund, Katze, Rind), politische Partei(CSU,FDP,Grün)</td>
-  </tr>
-<tr>
-    <td>Binary</td>
-    <td>dichotomous, logical, indicator, boolean</td>
-    <td>A special case of categorical data with just two categories of values (0/1,
-true/false).</td>
   </tr>
 <tr>
     <td>Ordinal</td>
@@ -53,3 +47,12 @@ true/false).</td>
     <td>Categorical data that has an explicit ordering. Hat aber keine Skalierung.</td>
 <td>beispiel in einem Fragebogen: selten, manchmal, oft</td>
   </tr>
+
+<tr>
+    <td>Binary</td>
+    <td>dichotomous, logical, indicator, boolean</td>
+    <td>A special case of categorical data with just two categories of values (0/1,
+true/false).</td>
+  </tr>
+</table>
+
