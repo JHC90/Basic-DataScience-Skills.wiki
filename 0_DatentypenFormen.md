@@ -6,7 +6,7 @@ python: Pandas.object
 r = Data-Frame.object
 
 * Non Rectangualr data
-    + Time Series Data
+ + Time Series Data
 viele instanzen einer Variable
 
 + Spatial Data structures
