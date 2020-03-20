@@ -9,11 +9,10 @@ residual = eine Abweichung eines predikteten Werte gegenüber der Realität<br>
 ɛ = Irreducible Error = Fehlerwert einer Schätzung (Umrechnung via aller Residuals usw), der mittelwert liegt bei dem Fehler bei 0​<br>
 λ = Eigenvalues bzw Tuningpaprameter
 Dataframe = Tabelle, rectangula
+y = input, dependent Variable, response, target, output, Predictor, features, Sample, row
+y = output, independent Variable, response, target, output
 
-x = Predictor, features, Sample, row
-y = Response, target
-
-row = Zeile, 
+row = Zeile, Menge an x
 Sample = Collection of rows
 
 
