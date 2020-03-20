@@ -11,7 +11,7 @@ muss für die ML-Modelle entweder OHE oder Dummy Encoding durchlaufen.
 
 <hr><hr>
 
-key-Terms for Data-Types
+# key-Terms for Data-Types
 
 <table style="width:100%">
   <tr>
@@ -27,7 +27,7 @@ key-Terms for Data-Types
    <tr>
     <td>Discrete</td>
     <td>integer, count</td>
-    <td>integer, count</td>
+    <td>Data that can take on only integer values, such as counts.</td>
   </tr>
   <tr>
     <td>Categorical</td>
