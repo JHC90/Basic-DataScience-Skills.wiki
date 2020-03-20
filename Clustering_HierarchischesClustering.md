@@ -8,6 +8,7 @@ Im gegensatz <a href="https://www.naftaliharris.com/blog/visualizing-k-means-clu
 
 ## Begriffe
 * Dendogramm = Baumstruktur die bei der HC entsteht
+<img src="https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Sample-Projects/Iris/imgs/ClusterDendogramm3.png?raw=true" alt="MDN">
 
 <hr><hr>
 
