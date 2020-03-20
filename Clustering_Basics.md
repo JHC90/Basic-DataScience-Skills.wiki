@@ -6,6 +6,7 @@ Identifikation identischer/Homogener Datengruppen => unsupervised Learning.
 * Cusotmer-Segementation
 
 
-## Clustering Algorithmen:<br>
+## <a href="https://scikit-learn.org/stable/modules/clustering.html">Clustering-Algorithmen-Sklearn</a>:<br>
 K-Mean => via Distanz (euklid bzw Manhatten)<br>
 Hierarchisches Clustern<br>
+
