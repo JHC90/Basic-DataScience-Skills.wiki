@@ -3,13 +3,13 @@
         <th>Bezeichnung</th>
         <th>Synonyme</th>
         <th>Beschreibung</th>
-        <th>Beispiel</th>
+        <th>Formel</th>
     </tr>
     <tr>
         <td>Mean / Mittelwert</td>
         <td>average</td>
         <td>The sum of all values divided by the number of values</td>
-        <td></td>
+        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_MEAN.PNG"></td>
     </tr>
     <tr>
         <td>Weighted mean</td>
