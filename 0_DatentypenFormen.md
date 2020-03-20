@@ -7,7 +7,7 @@ r = Data-Frame.object
 
 * Non Rectangualr data
   + Time Series Data
-viele instanzen einer Variable
+    viele instanzen einer Variable
 
-+ Spatial Data structures
-werden in Mapping und Location verwenden
+  + Spatial Data structures
+    werden in Mapping und Location verwenden
