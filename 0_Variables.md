@@ -21,7 +21,6 @@ bsp: welches Auto hat die besten werte
     <th>Bezeichnung</th>
     <th>Synonyme</th>
     <th>Beschreibung</th>
-<th>Eigenschaften</th>
     <th>Beispiel</th>
   </tr>
   <tr>
@@ -32,8 +31,9 @@ bsp: welches Auto hat die besten werte
   </tr>
    <tr>
     <td>Discrete</td>
-    <td>integer, count</td>
-    <td>Data that can take on only integer values, such as counts.</td>
+    <td>integer, count, ratio</td>
+    <td>Data that can take on only integer values, such as counts. Es gibt einen 0-Punkt</td>
+    <td>Alter, gewicht, gehalt</td>
   </tr>
   <tr>
     <td>Categorical</td>
