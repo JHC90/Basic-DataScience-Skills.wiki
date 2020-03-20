@@ -1,13 +1,16 @@
 # Aufteilung nach Quantitativ & Qualitativ
-## Quantitative /Numeric
+## Quantitative / Numeric / Continius
 => häufig Regression (! Vorsich! logistic Regression bspw für Klassifikation )
-nehmen numerischen Wert entgegen (dtype in Python = int64, float64)
+nehmen numerischen Wert entgegen (dtype in Python = int64, float64)<br>
+bsp: was ist der Aktienkurs
+
 
 
 ## Qualitative / Categorical 
 => häufig Klassifikation
 nehmen kategorischen Wert an
 muss für die ML-Modelle entweder OHE oder Dummy Encoding durchlaufen.
+bsp: welches Auto hat die besten werte
 
 <hr><hr>
 
@@ -18,11 +21,15 @@ muss für die ML-Modelle entweder OHE oder Dummy Encoding durchlaufen.
     <th>Bezeichnung</th>
     <th>Synonyme</th>
     <th>Beschreibung</th>
+<th>Eigenschaften</th>
+    <th>Beispiel</th>
   </tr>
   <tr>
     <td>Continious</td>
     <td>interval, float, numeric</td>
     <td>Data that can take on any value in an interval.</td>
+    <td>Animal Classification(Hund, Katze, Rind), politische Partei(CSU,FDP,Grün)</td>
+
   </tr>
    <tr>
     <td>Discrete</td>
