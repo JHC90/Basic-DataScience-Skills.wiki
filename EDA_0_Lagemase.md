@@ -6,9 +6,9 @@
         <th>Formel</th>
     </tr>
     <tr>
-        <td>Mean / Mittelwert</td>
-        <td>average</td>
-        <td>The sum of all values divided by the number of values</td>
+        <td>Mean</td>
+        <td>average / Mittelwert / arithmetisches Mittel / Durchschnittswert</td>
+        <td>The sum of all values divided by the number of values. Die Summe aller Werte durch die Anzahl der gesamten Werte liefert das arithmetische Mittel. Es zeigt auf „wo“ sich Daten befinden, nicht aber deren Verteilung.</td>
         <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_MEAN.PNG"></td>
     </tr>
     <tr>
@@ -20,7 +20,7 @@
     <tr>
         <td>median</td>
         <td>50th percentile</td>
-        <td>The value such that one-half of the data lies above and below</td>
+        <td>The value such that one-half of the data lies above and below. Der Median ist jener Wert der sich, wenn man eine Datenreihe auf- oder absteigend sortiert, in der Mitte der Datenpunkte befindet. Der Median ist im direkten Vergleich zu dem arithmetischen Mittel weniger Ausreißer  empfindlich.Der Median ist im Gegensatz zum arithmetischen Mittel weniger Ausreißer sensitiv. </td>
         <td></td>
     </tr>
     <tr>
