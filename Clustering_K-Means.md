@@ -6,6 +6,11 @@ Versucht bei der Zuordnung der Punkte zu den Clustern die Distant zum eigenen Ze
 
 <hr><hr>
 
+## Begriffe
+* Iteration = wieoft fängt das modell von vorne an. von vorne heißt in diesem Fall dass die ersten Zentroide neu gesetzt werden und der Komplette run aller Datenpunkzuweisungen stattfindet
+
+<hr><hr>
+
 ## Ablauf K-Means:
 wir geben die Anzahl(k) der Cluster vor<br>
 jeder Datenpunkt bekommt zufällig zahl zugewisen aus 1 bis k<br>
