@@ -21,7 +21,7 @@
         <td>median</td>
         <td>50th percentile</td>
         <td>The value such that one-half of the data lies above and below</td>
-        <td>50th percentile</td>
+        <td></td>
     </tr>
     <tr>
         <td>Weighted median</td>
@@ -41,12 +41,12 @@ values.</td>
         <td>Robust</td>
         <td>resistant</td>
         <td>Non sensetive to robust values</td>
-        <td>Frage Männlich / Weiblich</td>
+        <td></td>
     </tr>
     <tr>
         <td>Outlier</td>
         <td>extreme Value</td>
         <td>A data value that is very different from most of the data.</td>
-        <td>Frage Männlich / Weiblich</td>
+        <td></td>
     </tr>
 </table>
