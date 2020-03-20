@@ -8,8 +8,10 @@ für jedes Cluster wird ein Zentroid berechnet, dh bei 2 datenpunkten eben die h
 mit jedem neuen Datenpunkt der zu einem Zentroid hinzukommt gibt es eine neue Position für das Zentroid<br>
 jener Punkt der dem aktuell betrachteten Zentroid am nächsten liegt wird dem jeweiligen Cluster hinzugefügt => sind alle zentroide bestimmt next round<br>
 <hr><hr>
-## Pros & Cons:<br>
-### Pros:<br>
+
+## Pros & Cons:
+### Pros:
+
 leicht verständlich<br>
 schenll<br>
 Skalierbar bei großen Datensätzen<br>
