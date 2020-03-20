@@ -7,8 +7,7 @@ Versucht bei der Zuordnung der Punkte zu den Clustern die Distant zum eigenen Ze
 wir geben die Anzahl(k) der Cluster vor<br>
 jeder Datenpunkt bekommt zufällig zahl zugewisen aus 1 bis k<br>
 die ersten Zentroide werden clever gewählt<br>
-&nbsp&nbsp&nbsp&nbsp&nbsp
-ab jetzt läuft  der algorithmus iterativ bis sich die Zuweisung nicht mehr ändert(vgl while Änderunge fahre fort)<br>
+<&nbsp><&nbsp><&nbsp><&nbsp>ab jetzt läuft  der algorithmus iterativ bis sich die Zuweisung nicht mehr ändert(vgl while Änderunge fahre fort)<br>
 für jedes Cluster wird ein Zentroid berechnet, dh bei 2 datenpunkten eben die häflte aus x & y = neues Zentroid, kommt nun eine dritter punkt hinzu so wird der zentroid aus 2 Datenpunkten verwendet. der nächste punkt via euklid oder Manhatten. "Der nächste Punkt" zu einem Zentroid wird somit durch die Ähnlichkeit determiniert<br>
 mit jedem neuen Datenpunkt der zu einem Zentroid hinzukommt gibt es eine neue Position für das Zentroid<br>
 jener Punkt der dem aktuell betrachteten Zentroid am nächsten liegt wird dem jeweiligen Cluster hinzugefügt => sind alle zentroide bestimmt next round<br>
