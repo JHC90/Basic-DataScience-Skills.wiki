@@ -19,5 +19,13 @@ jedes Datenpaar das am ähnlichsten ist wird zusammengeführt<br>
 oberere Schritt wird solange wiederholt bis es nur noch ein Cluster gibt => Dendogramm abgeschlosen<br>
 zwischen jedem möglichen Datenpaar wird ein Unähnlichkeitsmas erstellt (Euklid bzw Manhatten)<br>
 
+<hr><hr>
+
+## Auswahl Anzahl Cluster
+
+ <a href="https://www.w3schools.com">
+
+
+
 
 https://stackabuse.com/hierarchical-clustering-with-python-and-scikit-learn/
