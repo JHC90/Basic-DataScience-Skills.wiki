@@ -28,8 +28,7 @@ bsp: welches Auto hat die besten werte
     <td>Continious</td>
     <td>interval, float, numeric</td>
     <td>Data that can take on any value in an interval.</td>
-    <td>Animal Classification(Hund, Katze, Rind), politische Partei(CSU,FDP,Grün)</td>
-
+    <td>Thermometer</td> 
   </tr>
    <tr>
     <td>Discrete</td>
@@ -40,6 +39,7 @@ bsp: welches Auto hat die besten werte
     <td>Categorical</td>
     <td>enums, enumerated, factors, nominal, polychotomous</td>
     <td>Data that can take on only a specific set of values representing a set of possible categories</td>
+    <td>Animal Classification(Hund, Katze, Rind), politische Partei(CSU,FDP,Grün)</td>
   </tr>
 <tr>
     <td>Binary</td>
@@ -50,5 +50,6 @@ true/false).</td>
 <tr>
     <td>Ordinal</td>
     <td>ordered factor</td>
-    <td>Categorical data that has an explicit ordering</td>
+    <td>Categorical data that has an explicit ordering. Hat aber keine Skalierung.</td>
+<td>beispiel in einem Fragebogen: selten, manchmal, oft</td>
   </tr>
