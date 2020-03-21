@@ -12,6 +12,12 @@
         <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_MEAN.PNG"></td>
     </tr>
     <tr>
+        <td>Trimmed mean</td>
+        <td></td>
+        <td>The average of all values after dropping a fixed number of extreme values. Ist somit etwas robuster</td>
+        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_TrimmedMEAN.PNG"></td>
+    </tr>
+    <tr>
         <td>Weighted mean</td>
         <td>Weighted average</td>
         <td>The sum of all values times a weight divided by the sum of the weights</td>
@@ -30,13 +36,7 @@
 below the sorted data</td>
         <td></td>
     </tr>
-    <tr>
-        <td>Trimmed mean</td>
-        <td></td>
-        <td>The average of all values after dropping a fixed number of extreme values. Ist somit etwas robuster</td>
-        <td><img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_TrimmedMEAN.PNG"></td>
-    </tr>
-    <tr>
+   <tr>
         <td>Harmonisches Mittel</td>
         <td></td>
         <td>Das harmonische Mittel ist eine Kennzahl, welche in Abhängigkeit von einer weiteren Einheit steht. (bspw. Geschwindigkeiten = Zeit / Strecke)</td>
