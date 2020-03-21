@@ -16,7 +16,12 @@
 
 # Formel
 man sortiert die daten Serie aufsteigend. Je nachdem ob nun eine gerade oder ungerade Zahl vorliegt wird das 50% percentil bzw der Median wiefolgt erstellt:
+
+## gerade Anzahl
 <img src="./imgs/Median_ODD.PNG" alt="MedianOdd">
+
+## ungerade
+<img src="./imgs/Median_even.PNG" alt="MedianOdd">
 
 # Verwendung
 bspw bei einem einkauf: hier kauf man zu einem Preis p eine Anzahl n eines produktes

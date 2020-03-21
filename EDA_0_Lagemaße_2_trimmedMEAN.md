@@ -1,4 +1,4 @@
-# Mean
+# Trimmed mean
 <table style="width: 100%;">
 <tbody>
 <tr>
@@ -8,13 +8,14 @@
 
 </tr>
 <tr>
-<td>Mean / average</td>
-<td>Mittelwert / arithmetisches Mittel / Durchschnittswert</td>
-<td>The sum of all values divided by the number of values. Die Summe aller Werte durch die Anzahl der gesamten Werte liefert das arithmetische Mittel. Es zeigt auf &bdquo;wo&ldquo; sich Daten befinden, nicht aber deren Verteilung.</td>
+<td>Trimmed mean</td>
+<td>M</td>
+<td>The average of all values after dropping a fixed number of extreme values. Ist somit etwas robuster</td>
 <tr>
 </table>
 
 # Formel
-<img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_MEAN.PNG" alt="" />
+<img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_TrimmedMEAN.PNG" alt="" />
 
 # Verwendung
+Wird verwendet wenn viele Ausreißer in der Datengrundlage sind. Ziel ist es diese zu eliminieren
