@@ -15,9 +15,10 @@
 </table>
 
 # Formel
-<img src="./imgs/EDA_VARIANZ.png" alt="" /><br>
+
+$$\sigma ^{^{2}}=\frac{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}{n-1}$$
 oder <br>
-<img src="./imgs/EDA_VARIANZ2.jpg" alt="" />
+$$\sigma ^{^{2}}=\frac{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}{n}$$
 
 
 # Erklärung und Anwendung

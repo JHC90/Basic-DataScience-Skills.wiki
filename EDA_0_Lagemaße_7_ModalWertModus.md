@@ -8,7 +8,7 @@
 
 </tr>
 <tr>
-<td></td>
+<td>mode</td>
 <td>Modus Modalwert</td>
 <td>Der Modalwert ist der Wert, der in einer Datenreihe am häufigsten vorkommt. Er kann bei der Verteilung bzw. Zuordnung von Gewichten von Bedeutung sein.</td>
 <tr>
