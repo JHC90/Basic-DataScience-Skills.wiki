@@ -1,8 +1,6 @@
-n = Anzahl Instanzen = Zeilen<br>
-i = anzahl für n || bspw die 2te beoabachtung = i = 2<br>
-n = Anzahl Feature = Spalten<br>
-i = anzahl für n || bspw die 2te beoabachtung = i = 2<br>
 
+
+<b>Regression</b>
 β = Koeffizienten (´Regression)<br>
 β0 = Interzept(y-Achse schnitt // x = 0)<br>
 β1..n = Steigung / Slope || die werden geschätzt<br>
@@ -17,6 +15,15 @@ y = output, independent Variable, response, target, output
 
 row = Zeile, Menge an x
 Sample = Collection of rows
+
+x! = x faktoriell = 4! = 4*3*2*1
+
+$\mu$ bzw  $\bar{x}$ = Arithmetisches Mittel bzw Mean
+
+$\sum$ = [Summenzeichen](linktoInsert)
+
+
+
 
 
 

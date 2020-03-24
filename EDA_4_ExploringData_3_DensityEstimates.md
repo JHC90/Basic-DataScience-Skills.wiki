@@ -3,11 +3,9 @@
 
 ArtVerwandt mit dem Histogramm. Ein Density Plot zeigt eher die Proportionen und nicht die Absoulte Verteilung. 
 
-## Eigenschaften Histogramme
-* bins alle gleich groß
-* leere Bins sind inkludiert
-* bins haben gleiche spannweite /breite
-* Anzahl der Bins ist user Abhängig (bsow eigene intervale / Percentile // Kundenwunsch)
+## Eigenschaften Density Estimates
+* ein density-plot ist die Smmothed version eines Histogramms
+
 
 ## 2. Darstellung
-<img src="./imgs/EDA_Quantile.PNG" alt="MedianOdd">
+<img src="https://miro.medium.com/max/1452/1*WpZZ-KFI6bA6_8T1DmrTlQ.png" alt="MedianOdd">

@@ -1,18 +1,14 @@
-
-Wichtig für
-* welche Visualisierung
-* welches Modell
-* welche Vorverarbeitung
-
-# Aufteilung nach Quantitativ & Qualitativ
-## Quantitative / Numeric / Continius
+# Datentypen
+<hr><hr>
+## Aufteilung nach Quantitativ & Qualitativ
+### Quantitative / Numeric / Continius
 => häufig Regression (! Vorsich! logistic Regression bspw für Klassifikation )
 nehmen numerischen Wert entgegen (dtype in Python = int64, float64)<br>
 bsp: was ist der Aktienkurs
 
 
 
-## Qualitative / Categorical 
+### Qualitative / Categorical 
 => häufig Klassifikation
 nehmen kategorischen Wert an
 muss für die ML-Modelle entweder OHE oder Dummy Encoding durchlaufen.

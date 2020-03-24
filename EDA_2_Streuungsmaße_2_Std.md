@@ -1,31 +1,24 @@
 # Standardabweichung
 
-<table style="width: 100%;">
-<tbody>
-<tr>
-<th>Englisch</th>
-<th>Deutsch</th>
-<th>Beschreibung</th>
-</tr>
-</tr>
-<tr>
-<td>STD</td>
-<td>Standard Deviation, L2-norm, Euclidean Norm</td>
-<td>Wie bereits erwähnt ist das Problem der Varianz, dass diese nicht das gleiche Skalenniveau
-wie die zugrundliegenden Daten beinhaltet. Dieses Problem löst die Standardabweichung.
-Sie ist wiederum die Wurzel der Varianz.</td></tr>
-</table>
+
+## Deutsch
+Standardabweichung, L2-norm, Euclidean Norm
+
+## Englsich
+Standard Deviation
+
+## Erklärung
+Wie bereits bei der Varianz erwähnt ist das Problem der Varianz, dass diese nicht das gleiche Skalenniveau wie die zugrundeliegende wie die zugrundliegenden Daten beinhaltet. Dieses Problem löst die Standardabweichung.
+Sie ist wiederum die Wurzel der Varianz.
+
+• Quadratwurzel der Varianz
+• Vorteil: gleiche Einheiten wie die Stichprobe (sample)
 
 # Formel
-
-$$\sqrt{\frac{a}{b}}$$
-
-$$\\begin{align*} f(x) &= x^2\\ g(x) &= \frac{1}{x}\\ F(x) &= \int^a_b \frac{1}{3}x^3 \end{align*}$$\
-
-
-You can use $$\LaTeX$$ to typeset formulas. A formula can be displayed inline, e.g. $$e=mc^2$$, or as a block:
-$$\int_\Omega \nabla u \cdot \nabla v~dx = \int_\Omega fv~dx$$
-Also check out this [LaTeX introduction](https://en.wikibooks.org/wiki/LaTeX/Mathematics).
+## Stichproben Standardabweichung
+$$std = s=  \sigma = \sqrt{\frac{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}{n-1}}$$
+## Populations Standardabweichung
+$$\sigma = \sqrt{\frac{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}{n}}$$
 
 
 

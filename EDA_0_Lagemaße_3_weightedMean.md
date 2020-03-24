@@ -15,7 +15,7 @@
 </table>
 
 # Formel
-<img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_WeightedMean.PNG" alt="" />
+$$WeightedMean = \bar{x_{w}} = \frac{\sum_{i=1}^{n}w_{i}x_{i}}{\sum_{i}^{n}w_{i}}$$
 
 # Verwendung
 bspw bei einem einkauf: hier kauf man zu einem Preis p eine Anzahl n eines produktes

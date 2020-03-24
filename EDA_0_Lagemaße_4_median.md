@@ -26,3 +26,9 @@ man sortiert die daten Serie aufsteigend. Je nachdem ob nun eine gerade oder ung
 # Verwendung
 bspw bei einem einkauf: hier kauf man zu einem Preis p eine Anzahl n eines produktes
 (je nach Ansicht) ist nun P die gewichtung(ode in anderem Szenraio eben die Anzahl), je nachdem was man genau betrachtet.
+
+## Mittelwert vs Median
+• Der Mittelwert kann durch Ausreißer beeinflusst werden.
+• Der Mittelwert von {2,3,2,3,2,12} ist 4
+• Der Median beträgt 2,5
+• Der Median liegt viel näher bei den meisten Werten in der Serie!

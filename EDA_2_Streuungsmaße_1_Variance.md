@@ -1,28 +1,33 @@
-# Variance
+# Varianz
 
-<table style="width: 100%;">
-<tbody>
-<tr>
-<th>Englisch</th>
-<th>Deutsch</th>
-<th>Beschreibung</th>
-</tr>
-</tr>
-<tr>
-<td>Variance, MSE</td>
-<td>Mean</td>
-<td>Im Gegensatz zur Streuung werden bei der Varianz alle Datenpunkte ber&uuml;cksichtigt. Von jedem Punkt<br />wird hierbei der Mittelwert abgezogen. Da bei dieser Subtraktion<br />negative Ergebnisse positive Werte aufheben w&uuml;rden, wird jedes Einzelergebnis<br />zun&auml;chst mit 2 potenziert/quadriert. Somit werden alle Abweichungen um den Mittelwert<br />erfasst. Die entstehende Summe wird daraufhin durch die Anzahl der beteiligten<br />Datenpunkte dividiert.</td></tr>
-</table>
+## Englsich
+Variance
 
-# Formel
+## Erklärung
+• Varianz berücksichtigt im Gegensatz zur Range jeden Datenpunkt
+• Wir beginnen mit der Berechnung der Summe der Abstände im
+Quadrat von jedem Punkt zum Mittelwert
+• Es gibt einen Unterschied zwischen der Stichprobenvarianz und der
+Varianz der Grundgesamtheit
+• Faktor der Bessel-Korrektur (𝒏-𝟏) => wenn man auf einer Stichprobe dIe Kalkulation aufbaut
+• Faktor der Bessel-Korrektur (𝒏-𝟏) => wenn man auf einer Stichprobe dIe Kalkulation aufbaut
 
-$$\sigma ^{^{2}}=\frac{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}{n-1}$$
-oder <br>
-$$\sigma ^{^{2}}=\frac{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}{n}$$
+## Formel
+
+### Stichprobenvarianz
+$$s^2=\frac{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}{n-1}$$
 
 
-# Erklärung und Anwendung
-Bsp regression. nachdem man eine Regression erstellt hat und diese für predictions nutzt kannman zwischen dem realen wert(supervised Model) & dem predicteten wert eine Abweichung berechnen(Ŷ-Y = ɛ) . Wir wollen jetzt für die gesammelten preciteten Daten den gesamt Σɛ haben. die individuellen ɛ können nun jedoch entweder größer oder kleiner als die realen werte sein. würden wir diese lediglich aufsummieren, so würden sich positive mit negativen Abweichungen aufheben. Ziel ist es eine Abweichung so nah wie möglich oder gleich 0 zu haben. 
+### Populationsvarianz
+$$\sigma^2 = \frac{\sum (X-\mu)^2}{N}$$ 
+
+
+## Anwendung
+Bsp regression. nachdem man eine Regression erstellt hat und diese für predictions nutzt kann man zwischen dem realen wert(supervised Model) & dem predicteten wert eine Abweichung berechnen(Ŷ-Y = ɛ) . Wir wollen jetzt für die gesammelten preciteten Daten den gesamt Σɛ haben. die individuellen ɛ können nun jedoch entweder größer oder kleiner als die realen werte sein. würden wir diese lediglich aufsummieren, so würden sich positive mit negativen Abweichungen aufheben. Ziel ist es eine Abweichung so nah wie möglich oder gleich 0 zu haben. 
 Daher werden die indiviuellen ɛ für jeden predicteten wert zunächst quadriert. Dieser wird dann aufsummiert => MSE, um wieder zurück in die Skalierung der zugrundeliegenden Datenbasis zu switchen, wird der MSE dann mit 0.5 potenziert => Wurzeln wird gezogen. 
 
 Bezogen nun auf das BSP varianz. Wir untersuchen die ɛ werte. diese variieren um die reale Funktion. Wir versuchen diese Streung so gering wie möglich zu halten. 
+
+## Einbetten im Kontext MSE
+Im Gegensatz zur Streuung werden bei der Varianz alle Datenpunkte ber&uuml;cksichtigt. Von jedem Punktwird hierbei der Mittelwert abgezogen. Da bei dieser Subtraktion negative Ergebnisse positive Werte aufheben w&uuml;rden, wird jedes Einzelergebnis zun&auml;chst mit 2 potenziert/quadriert. Somit werden alle Abweichungen um den Mittelwert<br />erfasst. Die entstehende Summe wird daraufhin durch die Anzahl der beteiligtenDatenpunkte dividiert.
+Der MSE misst somit die streung der Summe aller quadrierten Fehler
