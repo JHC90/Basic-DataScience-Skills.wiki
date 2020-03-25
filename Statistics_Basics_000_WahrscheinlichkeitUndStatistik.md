@@ -4,8 +4,8 @@
 “was kann ich über eine Population wissen, wenn es mir nicht möglich ist, jedes Mitglied zu erreichen?
 
 ## Wahrscheinlichkeiten
-Wahrscheinlichkeiten helfen uns dabei, zu wissen, wie sicher wir in
-unserer Annahme sein können.
+Wahrscheinlichkeiten helfen uns dabei, zu wissen, wie sicher wir in unserer Annahme sein können. Die Wahrscheinlichkeit ist ein Wert zwischen 0 und 1, bei dem ein bestimmtes Ereignis eintritt. 
+
 
 ## Beispiel Paarship
 

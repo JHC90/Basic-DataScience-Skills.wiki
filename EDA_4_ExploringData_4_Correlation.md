@@ -23,6 +23,10 @@ Bisher haben wir ein Feature jeweils isoliert betrachtet,mit der Korrelation bet
 
 
 ## Korrealtionskoeffizienten
+* Populationskovarianz<br>
+   $$cov(X,Y) =
+  \frac{1}{N}\sum_{i=1}^{n}(x_i-\bar{x})(y_i-\bar{y})$$
+  
 * Pearson-Korrelation
   * Formel<br>
   $$r =
