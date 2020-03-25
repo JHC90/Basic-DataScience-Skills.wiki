@@ -37,8 +37,12 @@ $$n^{r}$$
 ## Kombinationen
  $n = Anzahl der Kombiatioen $
  $r = gleichzeitig verwendeter Objekte $
-### Anzahl der Kombinationen einer Reihe
+### Anzahl der Kombinationen OHNE WDH einer Reihe
 $$\ _{n}C_{r} =   \frac{n!}{r!(n-r)!}$$
+### Anzahl der Kombinationen MIT WDH einer Reihe
+$$_{n+r-1}C_{r} =   \frac{(n+r-1)!}{r!(n-1)!}$$
+
+
 
 
 

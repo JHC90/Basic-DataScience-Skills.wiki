@@ -1,48 +1,27 @@
-# Permutation
+# Kombinationen
 
-Eine Permutation sind die Kombinationen einer Anordnung von Objekten in einer bestimmten Reihenfolge
-Die möglichen Permutationen der Buchstaben a, b und c sind:
+Ungeordnete Anordnungen von Objekten werden als Kombinationen bezeichnet.
+Eine Gruppe von Personen, die ein Team bilden, bleiben die gleiche Gruppe, unabhängig der Reihenfolge.
 
-abc
-acb
-bac
-bca
-cab
-cba
+Im gegensaetz zu Permutationen ist die Reohenfolge bei der Kombinatorik egal:
 
-Für einfache Beispiele wie abc berechnen wir die Anzahl der möglichen Permutationen als 𝑛! („n faktoriell")
-abc = 3 Items
-𝑛! = 3! = 3 × 2 × 1 = 6 Permutationen
+ABC == BCA => Kombinatorik
+ABC != BCA => Permutation
 
+## Formeln
+### Kombination OHNE Wdh(bsp Leute aus eienm team || Pizza belegen, jede Zutat nur 1x)
+$$_{n}C_{r} =   \frac{n!}{r!(n-r)!}$$
+### Kombination MIT Wdh(b Pizza belegen, jede Zutat kann mehrfach)
+$$_{n+r-1}C_{r} =   \frac{(n+r-1)!}{r!(n-r)!}$$
 
-Man kann auch eine Teilmenge von Elementen in einer Permutation verwenden
-Die Anzahl der Permutationen einer Menge 𝑛-Elemente mit 𝑟 gleichzeitig verwendeter Elemente, wird durch die folgende Formel ermittelt:
-$$\ _{n}P_{r} =   \frac{n!}{(n-r)!}$$
-
-
-# Bsp Permutation OHNE Wiederholung
-Eine Website benötigt ein 4-stelliges Passwort
-Zeichen können entweder Kleinbuchstaben (ohne Umlaute) oder die Ziffern 0-9 sein.
-Kein Buchstabe oder kein Zeichen darf mehrfach verwendet werden
-Wie viele verschiedene Passwörter kann es geben?
-
-<b>Lösung OHNE Wiederholung</b>
-Wir ermitteln also, dass 𝑛 oder die Anzahl der Objekte 26 Buchstaben + 10 Zahlen = 36 ist
-𝑟, oder die Anzahl der gleichzeitig zu verwendenden Zeichen ist 4
-Diese Zahlen setzen wir nun in die Formel ein:
-$$\ _{36}P_{4} =   \frac{36!}{(36-4)!} = \frac{36!}{(32)!} = 1413720.0$$
-
-# Permutation Mit Wiederholung
-Die Anzahl der Permutationen einer Menge 𝑛-Items mit 𝑟 gleichzeitig verwendeter Items mit Wiederholung wird beschrieben in: $n^r$
-
-## Bsp Permutation MIT Wiederholung
-Wie viele 4-stellige Nummernschilder kann es mit den Ziffern 0 bis 9 geben, bei erlaubter Wiederholung der Ziffern
-
-<b>Lösung MIT Wiederholung</b>
-$$n^{r}=10^{4} = Permutationen = 10000$$
-
-<b>Lösung OHNE Wiederholung</b>
-$$\ _{10}P_{4} =   \frac{10!}{(10-4)!} = \frac{10!}{(6)!} = 5040.0$$
-
-
+## Bsp:
+Wie viele 3-Buchstaben-Kombinationen können aus den Buchstaben ABCDE gebildet werden?
+### Kombinationen
+n = 5 = Anzahl aller Ereginisse
+r = 3 = Anzahl dieausgewählt wurde
+$$_{n}C_{r} =   \frac{n!}{r!(n-r)!}$$
+=> 
+$$_{5}C_{3} =   \frac{5!}{3!(5-3)!} =  \frac{5!}{3!(2)! }= 10$$
+### Permutaion im Verleich
+$$_{5}P_{3} =   \frac{5!}{5-3)!} = 60$$
 
