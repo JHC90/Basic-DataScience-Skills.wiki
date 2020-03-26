@@ -38,14 +38,17 @@ Unter der Annahme, dass unsere Nullhypothese gültig ist und die Wahrscheinlichk
 ## Hypothesentests-Tails
 Das Signifikanzniveau α ist das Gebiet innerhalb des Ablehnungsbereichs (Tail) unserer Nullhypothese.
 
-* Wenn α = 0,05 und die Alternativhypothese <mark>kleiner</mark> als Null ist(vgl. dieses markdown "Bsp. Hypothesen-Bildung"), dann hat der linke Ablehnungsbereich (left-tail) unserer Wahrscheinlichkeitskurve eine Fläche von 0,05.
+* Left-Tail
+  Wenn α = 0,05 und die Alternativhypothese <mark>kleiner</mark> als Null ist(vgl. dieses markdown "Bsp. Hypothesen-Bildung"), dann hat der linke Ablehnungsbereich (left-tail) unserer Wahrscheinlichkeitskurve eine Fläche von 0,05.
 ![](imgs/2020-03-26-08-52-25.png)
 
-* Wenn α = 0,05 und die Alternativhypothese <mark>größer</mark> als Null ist(vgl. dieses markdown "Bsp. Hypothesen-Bildung"), dann hat der rechte Ablehnungsbereich (right-tail) unserer Wahrscheinlichkeitskurve eine Fläche von 0,05
+* Right-Tail
+   Wenn α = 0,05 und die Alternativhypothese <mark>größer</mark> als Null ist(vgl. dieses markdown "Bsp. Hypothesen-Bildung"), dann hat der rechte Ablehnungsbereich (right-tail) unserer Wahrscheinlichkeitskurve eine Fläche von 0,05
 
 ![](imgs/2020-03-26-09-05-42.png)
 
-* Wenn α = 0,05 und die Alternativhypothese <mark>ungleich</mark> Null ist, (vgl. dieses markdown "Bsp. Hypothesen-Bildung"),  dann haben beide Ablehnungsbereich (tails) unserer Wahrscheinlichkeitskurve eine Fläche von 0,05
+* Two-Tail
+  Wenn α = 0,05 und die Alternativhypothese <mark>ungleich</mark> Null ist, (vgl. dieses markdown "Bsp. Hypothesen-Bildung"),  dann haben beide Ablehnungsbereich (tails) unserer Wahrscheinlichkeitskurve eine Fläche von 0,05
 
 ![](imgs/2020-03-26-09-08-45.png)
 
@@ -59,6 +62,8 @@ wert2 = 0.9750
 
 Öffne  [Z-Tabelle](./Table-z-distribution.pdf) und suche nach dem entsprechenden Wert (vgl [Normalverteilung](./Statistics_Basics_015_Normalverteilung.md)) :
 ![](imgs/2020-03-26-09-31-13.png)
+
+bei dem Heraussuchen gibt es einen Sonderfall In meiner [Beispielimplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/7_Hypothesentest_Mittelwert.ipynb) wird dieser behandelt. Konkret kann es vorkommen, dass ein 𝛼-Wert nicht in der Z-Table als tatsächliche Ausprägung auftritt(bsp 𝛼 = 0.01). In diesem Fall wählt man das "Gap, dass dem gewünschten 𝛼" am nächsten kommt, und berechnet einen Zwert der hierbei dazwischen liegt. Sprich bei 𝛼 = 0.01 (-2.32 + (-2.33))/2 = -2.325. Dieser -2.325 ist dann der Wert, welcher ür die weiteren Vergelichsschritte verwendet wird.
 
 ## Mittelwerttest vs. Häufigkeitstest
 * Mittelwerttest (test of means)
