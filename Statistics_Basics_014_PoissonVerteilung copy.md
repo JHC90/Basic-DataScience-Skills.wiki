@@ -1,7 +1,7 @@
 
 # Poisson-Verteilung
 
-[PythonImplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/6_Poisson.ipynb)
+[PythonImplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/6_Poisson.ipynb) der Aufgaben die hier behandelt werden. 
 
 ## Quick & Dirty
 Eine Binomialverteilung berücksichtigt die Anzahl der Erfolge aus n Versuchen.

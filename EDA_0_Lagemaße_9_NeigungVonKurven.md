@@ -40,5 +40,8 @@
 </tbody>
 </table>
 
+Die Schiefe einer Kurve ist auch bei der [Normalverteilung](./Statistics_Basics_015_Normalverteilung.md) von Bedeutung.
+
+
 # Verwendung
  

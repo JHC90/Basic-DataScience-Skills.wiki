@@ -12,5 +12,3 @@ wenn es um die Inferenz und dessen Verständnis geht
 
 <b>Vorteil wenn mehr Felxibility</b>
 wenn es um die Prediction 
-
-https://medium.com/@singhkhushwinder/interpretability-vs-predictivity-of-a-model-3ba8e11b3117

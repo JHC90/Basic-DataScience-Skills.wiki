@@ -1,7 +1,8 @@
 # Wahrscheinlichkeit und Statistik
 
 ## Statistik
-“was kann ich über eine Population wissen, wenn es mir nicht möglich ist, jedes Mitglied zu erreichen?
+“was kann ich über eine Population wissen, wenn es mir nicht möglich ist, jedes Mitglied zu erreichen? Statistik ist die Anwendung dessen von dem was wir wissen auf das
+was wir wissen wollen
 
 ## Wahrscheinlichkeiten
 Wahrscheinlichkeiten helfen uns dabei, zu wissen, wie sicher wir in unserer Annahme sein können. Die Wahrscheinlichkeit ist ein Wert zwischen 0 und 1, bei dem ein bestimmtes Ereignis eintritt. 

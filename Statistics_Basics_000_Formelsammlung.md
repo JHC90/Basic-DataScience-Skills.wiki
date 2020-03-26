@@ -42,6 +42,11 @@ $$\ _{n}C_{r} =   \frac{n!}{r!(n-r)!}$$
 ### Anzahl der Kombinationen MIT WDH einer Reihe
 $$_{n+r-1}C_{r} =   \frac{(n+r-1)!}{r!(n-1)!}$$
 
+## Verteilungen
+### Gleichverteilung
+### Bernoulli-Verteilung
+### Poisson-Verteilung
+
 
 
 
