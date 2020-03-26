@@ -52,7 +52,7 @@ Der Mittelwert muss jedoch nicht null sein, und σ muss nicht eins sein.
 Wenn wir feststellen, dass sich eine Population einer Normalverteilung annähert,
 dann können wir einige wichtige Schlüsse darüber ziehen, wenn wir wissen, dass es sich um den Mittelwert (Erwartungswert) und eine Standardabweichung handelt
 
-## Formeln der Normalveteilung
+## Formeln der Normalverteilung
 
 in der [Statistik](./Statistics_Basics_000_WahrscheinlichkeitUndStatistik.md) werden Stichproben-, Standardfehler- und Hypothesentests zur Auswertung von Experimente verwendet. Ein großer Teil dieser Prozedur besteht darin, zu verstehen, wie man eine Normalverteilung "standardisiert".
 

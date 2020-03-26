@@ -7,10 +7,10 @@ Variance
 • Varianz berücksichtigt im Gegensatz zur Range jeden Datenpunkt
 • Wir beginnen mit der Berechnung der Summe der Abstände im
 Quadrat von jedem Punkt zum Mittelwert
-• Es gibt einen Unterschied zwischen der Stichprobenvarianz und der
-Varianz der Grundgesamtheit
-• Faktor der Bessel-Korrektur (𝒏-𝟏) => wenn man auf einer Stichprobe dIe Kalkulation aufbaut
-• Faktor der Bessel-Korrektur (𝒏-𝟏) => wenn man auf einer Stichprobe dIe Kalkulation aufbaut
+• Es gibt einen Unterschied zwischen der Stichprobenvarianz und der Varianz der Grundgesamtheit
+• Faktor der Bessel-Korrektur (𝒏-𝟏) => wenn man auf einer Stichprobe die Kalkulation aufbaut
+• ist die quadrierte Standardabweichung
+
 
 ## Formel
 

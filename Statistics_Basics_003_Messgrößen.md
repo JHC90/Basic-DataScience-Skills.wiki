@@ -6,12 +6,12 @@ Check out EDA-Lagemaße
 Beschreibt die „Lokalisierung“ der Daten.
 Die "Form" der Daten kann nicht beschrieben werden
 
-einfachstes sind mean, median & mode
+einfachstes sind [mean](./EDA_0_Lagemaße_1_MEAN.md), [median](./EDA_0_Lagemaße_4_median.md)& [mode](EDA_0_Lagemaße_7_ModalWertModus.md)
 
 ## Messgrößen der Dispersion = Verteilung einer Variable
 Check out EDA-Streuungsmaße
 
-einfachstes sind Streuung(range), Varianz & Mode
+einfachstes sind [Streuung(range)](EDA_0_Lagemaße_8_MaxMinRange.md), [Varianz ](EDA_2_Streuungsmaße_1_Variance.md)& [Standardabweichung](EDA_2_Streuungsmaße_2_Std.md)
 
 
 ## Bivariate Daten

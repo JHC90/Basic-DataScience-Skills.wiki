@@ -14,6 +14,12 @@ Sie ist wiederum die Wurzel der Varianz.
 • Quadratwurzel der Varianz
 • Vorteil: gleiche Einheiten wie die Stichprobe (sample)
 
+Die Standardabweichung gibt Aufschluss darüber wie weit Daten verteilt sind.
+Im kommenden BSP haben die beiden den gleichen Mittelwert von 10, sind jedoch unteschiedlich verteilt:
+a) 1 10 5 24
+b) 7 9 11 13
+Die Standardabweichung spiegelt die summierte durchschnittliche Abweichung der einzelnen Datenpunkte.
+
 # Formel
 ## Stichproben Standardabweichung
 $$std = s=  \sigma = \sqrt{\frac{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}{n-1}}$$
