@@ -35,6 +35,8 @@ Was also lässt uns die Nullhypothese zurückweisen oder nicht zurückweisen? =>
 Wir führen eine Untersuchung durch und speichern die Ergebnisse. 
 Unter der Annahme, dass unsere Nullhypothese gültig ist und die Wahrscheinlichkeit, die getroffene Annahme zu beobachten sehr klein ist (innerhalb von 0,05), lehnen wir die Nullhypothese ab. Dazu brauch ich ein vorgegeben Signifikanzniveau(aus Angabe aus Business) α. Wenn α nicht angegeben ist dann ist dieses α = 0,05.
 
+Kurz zusammengefasst: Ich berechene eine Teststatistik Z(= groß Z). Anschließend schlag ich je na Signifikanzniveau einen kritischen Wert z (= klein z)in der Z-Tabelle nach. Je nachdem welcher der Werte nun größer oder eben kleiner ist nehme ich die Nullhypothese nun an oder nicht. 
+
 ## Hypothesentests-Tails
 Das Signifikanzniveau α ist das Gebiet innerhalb des Ablehnungsbereichs (Tail) unserer Nullhypothese.
 
@@ -63,7 +65,10 @@ wert2 = 0.9750
 Öffne  [Z-Tabelle](./Table-z-distribution.pdf) und suche nach dem entsprechenden Wert (vgl [Normalverteilung](./Statistics_Basics_015_Normalverteilung.md)) :
 ![](imgs/2020-03-26-09-31-13.png)
 
+### !!! sonderfall Z-Wert ablesen
 bei dem Heraussuchen gibt es einen Sonderfall In meiner [Beispielimplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/7_Hypothesentest_Mittelwert.ipynb) wird dieser behandelt. Konkret kann es vorkommen, dass ein 𝛼-Wert nicht in der Z-Table als tatsächliche Ausprägung auftritt(bsp 𝛼 = 0.01). In diesem Fall wählt man das "Gap, dass dem gewünschten 𝛼" am nächsten kommt, und berechnet einen Zwert der hierbei dazwischen liegt. Sprich bei 𝛼 = 0.01 (-2.32 + (-2.33))/2 = -2.325. Dieser -2.325 ist dann der Wert, welcher ür die weiteren Vergelichsschritte verwendet wird.
+![](imgs/2020-03-26-11-43-20.png)
+
 
 ## Mittelwerttest vs. Häufigkeitstest
 * Mittelwerttest (test of means)
@@ -97,7 +102,8 @@ vergleiche den P-Wert mit dem Signifikanzniveau 𝛼
 <hr>
 
 ## BSP-Implementierungen:
-
+[IplementierungMittelwert](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/7_Hypothesentest_Mittelwert.ipynb)
+[IplementierungHäufigkeiten](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/8_Hypothesentest_H%C3%A4ufigkeiten.ipynb)
 
 
 
