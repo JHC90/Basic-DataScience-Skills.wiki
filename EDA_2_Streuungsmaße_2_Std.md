@@ -33,3 +33,6 @@ Bsp regression. nachdem man eine Regression erstellt hat und diese für predicti
 Daher werden die indiviuellen ɛ für jeden predicteten wert zunächst quadriert. Dieser wird dann aufsummiert => MSE, um wieder zurück in die Skalierung der zugrundeliegenden Datenbasis zu switchen, wird der MSE dann mit 0.5 potenziert => Wurzeln wird gezogen. 
 
 Bezogen nun auf das BSP varianz. Wir untersuchen die ɛ werte. diese variieren um die reale Funktion. Wir versuchen diese Streung(Varianz und somit die Standardabweichung) so gering wie möglich zu halten. 
+
+## Verwendung
+[PythonImplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/0_Basic-Lagema%C3%9FeAndDispersion.ipynb)

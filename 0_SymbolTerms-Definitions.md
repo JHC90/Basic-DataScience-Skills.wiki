@@ -6,7 +6,7 @@
 
 ## Technical-Basics
 
-Feature = Spalte, Column, Attribute, 
+Feature = Spalte, Column, Attribute, Dimension
 = zunächst alle Spalten unabhängig von x &Y
 
 Instanz = Zeile, Record, Case, Observation, Beobachtung 

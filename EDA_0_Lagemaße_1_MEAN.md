@@ -18,3 +18,4 @@
 <img src="https://raw.githubusercontent.com/JHC90/Basic-DataScience-Skills/master/Sample-Projects/ISLR/imgs/EDA_MEAN.PNG" alt="" />
 
 # Verwendung
+[PythonImplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/0_Basic-Lagema%C3%9FeAndDispersion.ipynb)

@@ -31,3 +31,6 @@ Bezogen nun auf das BSP varianz. Wir untersuchen die ɛ werte. diese variieren u
 ## Einbetten im Kontext MSE
 Im Gegensatz zur Streuung werden bei der Varianz alle Datenpunkte ber&uuml;cksichtigt. Von jedem Punktwird hierbei der Mittelwert abgezogen. Da bei dieser Subtraktion negative Ergebnisse positive Werte aufheben w&uuml;rden, wird jedes Einzelergebnis zun&auml;chst mit 2 potenziert/quadriert. Somit werden alle Abweichungen um den Mittelwert<br />erfasst. Die entstehende Summe wird daraufhin durch die Anzahl der beteiligtenDatenpunkte dividiert.
 Der MSE misst somit die streung der Summe aller quadrierten Fehler
+
+## Verwendung
+[PythonImplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/0_Basic-Lagema%C3%9FeAndDispersion.ipynb)

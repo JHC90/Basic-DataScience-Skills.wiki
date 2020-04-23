@@ -32,3 +32,6 @@ bspw bei einem einkauf: hier kauf man zu einem Preis p eine Anzahl n eines produ
 • Der Mittelwert von {2,3,2,3,2,12} ist 4
 • Der Median beträgt 2,5
 • Der Median liegt viel näher bei den meisten Werten in der Serie!
+
+## Verwendung
+[PythonImplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/0_Basic-Lagema%C3%9FeAndDispersion.ipynb)

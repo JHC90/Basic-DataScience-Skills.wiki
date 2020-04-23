@@ -92,7 +92,7 @@ Formel:
 
 
 ## Beispielimplementierung
-
+[Beispielimplementierung](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Statistic-Basics/9_t-Verteilung.ipynb)
 
 
 

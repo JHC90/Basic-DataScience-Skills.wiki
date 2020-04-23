@@ -54,7 +54,7 @@ dann können wir einige wichtige Schlüsse darüber ziehen, wenn wir wissen, das
 
 ## Formeln der Normalverteilung
 
-in der [Statistik](./Statistics_Basics_000_WahrscheinlichkeitUndStatistik.md) werden Stichproben-, Standardfehler- und Hypothesentests zur Auswertung von Experimente verwendet. Ein großer Teil dieser Prozedur besteht darin, zu verstehen, wie man eine Normalverteilung "standardisiert".
+in der [Statistik](./Statistics_Basics_000_WahrscheinlichkeitUndStatistik.md) werden Stichproben-, Standardfehler- und [Hypothesentests ](./Statistics_Basics_020Hypothesentests.md)zur Auswertung von Experimente verwendet. Ein großer Teil dieser Prozedur besteht darin, zu verstehen, wie man eine Normalverteilung "standardisiert".
 
 Wir können jede Normalverteilung nehmen und sie auf eine normale Standardnormalverteilung standardisieren.
 Wir werden in der Lage sein, jeden Wert aus einer Normalverteilung zu nehmen und ihn durch einen Z-Wert zu standardisieren. Mit diesem Z-Wert können wir dann das [Perzentil](./EDA_0_Lagemaße_10_Quantil.md) eines bestimmten x-Wertes berechnen.
