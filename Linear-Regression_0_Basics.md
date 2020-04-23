@@ -1,3 +1,6 @@
+# Lineare Regression Basics
+
+
 <i>ˆf</i>(x) +  ɛ​ = Ŷ<br>
 
 <i>f</i> =reale Funktion(kennt man nur dann wenn man dataset von hier ausgeneriert, das was man eigentlich sucht)<br>
@@ -15,3 +18,7 @@ Y = tatsächlicher Wert<br>
 ![](imgs/2020-04-23-11-33-55.png)
 
 Check diese [Notiz](./Lineare-Regression_0_Modelle.md)
+
+Vorgehen
+1. [EDA](./EDA_Landingpage.md)
+2. [Train / Test-Split](./)

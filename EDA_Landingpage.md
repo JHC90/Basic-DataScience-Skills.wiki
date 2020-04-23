@@ -1,10 +1,20 @@
 # EDA-Landingpage
 
 klassisches Vorgehen bei der EDA. Der großteil der Funktionen wird in meinem [Pandas-Erklärungen](https://github.com/JHC90/PrivatePythonCheats/blob/master/Packete/Packet_Visualisierung_Pandas.ipynb) gelistet
+
+
 * df = pd.read_csv("./df.csv")
+* print(type(df)) <br>
+  ggf numpy => umwandeln
+* df.shape
+* df.isna()
+* df.isna().any()
+* df.isna().any().any()
 * df.columns
-* df.head()| => check dass in der ersten Zeile keine unerwarteten werte vokrommen => Fragestellung (column names)
-* df.tail() | => check dass in der letzten Zeile keine unerwarteten werte vokrommen
+* df.head()<br> 
+  => check dass in der ersten Zeile keine unerwarteten werte vokrommen => Fragestellung (column names)
+* df.tail()<br>
+  => check dass in der letzten Zeile keine unerwarteten werte vokrommen
 * df.info()
 * df.describe()
 * [Pairplott](./EDA_4_ExploringData_9_Pairplots.md)

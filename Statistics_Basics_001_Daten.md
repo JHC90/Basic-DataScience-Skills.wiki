@@ -14,3 +14,14 @@ Sie helfen uns die Dinge zu verstehen, wie sie sind:
 "Welche Beziehungen bestehen zwischen zwei Ereignissen?"
 „Müssen Menschen, die einen Apfel am Tag essen, weniger häufig zum
 Arzt als solche, die das nicht tun?
+
+---
+
+Bei der Modellierung geschieht folgende mögliche Aufteilung in 
+
+* Train-Data
+  * ggf Validation Data
+* Test-Data
+
+Dazu verwendet man in Python den Train/Test-Split von SKLearn
+

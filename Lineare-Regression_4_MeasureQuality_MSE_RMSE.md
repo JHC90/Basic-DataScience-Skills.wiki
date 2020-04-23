@@ -1,3 +1,32 @@
+# MSE, RMSE, MAE
+Diese Drei können als Regressionsauswertungsmetriken bezeichnet werden.
+
+
+Hier sind drei der üblichen Metriken zur Auswertung von Regressions Aufgaben:
+
+Mean Absolute Error (MAE) ist der Durchschnitt des absoluten Werts der Errors:
+$$\frac{1}{n} \sum_{i=1}^{n}\left|y_{i}-\hat{y}_{i}\right|$$
+
+
+Mean Squared Error (MSE) ist der Durchschnitt der quadrierten Errors:
+
+$$\frac{1}{n} \sum_{i=1}^{n}\left(y_{i}-\hat{y}_{i}\right)^{2}$$
+
+Root Mean Squared Error (RSME) ist die Quadratwurzel des Durchschnitts der quardrierten Errors:
+$$\sqrt{\frac{1}{n} \sum_{i=1}^{n}\left(y_{i}-\hat{y}_{i}\right)^{2}}$$
+
+Diese Matriken vergleichen:
+
+* **MAE** ist am leichtesten zu verstehen, da sie den durchschnittlichen Error angibt
+* **MSE** ist verbreiteter, da MSE die größeren Errors "bestraft", was in der realen Welt nützlich ist
+* **RSME** ist sogar noch verbreiteter als MSE, da RMSE in "y" Einheiten interpretierbar ist
+
+Alle drei sind sogenannte *loss functions*, da wir sie minimieren wollen!
+
+
+------
+
+
 Wir müssen die Predicition messen können.<br>
 ergo geht es hier um ein Supervised Problem. Die Abstände = Fehlerwerte(im bild rote Linien) zwischen realen werten(violette Kreise) und predicteten werten(entlang der blauen Linie) würden sich aufheben, da manch zu gut und ander zu schlecht predicted wurden, wenn man diese lediglich aufsummiert => man quadriert die Fehler werte
 
