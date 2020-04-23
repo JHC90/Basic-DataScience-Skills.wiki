@@ -53,3 +53,7 @@ BildZumEinfügenInContainer
 ## 2. Darstellung
 hier eine Kombination aus der Korrelationmatrix & einer Heatmap für die IRIS-Daten
 ![](imgs/2020-03-26-08-12-51.png)
+
+Positive Korrelation = +1
+Keine Korrelation = 0
+negative Korrelation = -1

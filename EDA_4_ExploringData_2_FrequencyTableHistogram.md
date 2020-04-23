@@ -11,7 +11,7 @@ Die beiden Tools zeigen entweder in Tabellen form oder in grafischer Darstellung
 * bins alle gleich groß
 * leere Bins sind inkludiert
 * bins haben gleiche spannweite /breite
-* Anzahl der Bins ist user Abhängig (bsow eigene intervale / Percentile // Kundenwunsch)
+* Anzahl der Bins ist user Abhängig (bspw eigene intervale / Percentile // Kundenwunsch)
 
-## 2. Darstellung
-<img src="./imgs/EDA_Quantile.PNG" alt="MedianOdd">
+## 2. Darstellung Distribution Plot
+![](imgs/2020-04-23-12-13-36.png)

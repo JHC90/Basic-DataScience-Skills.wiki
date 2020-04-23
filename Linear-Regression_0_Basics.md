@@ -5,3 +5,13 @@
 Ŷ = vorhergesagter wert<br>
 Y = tatsächlicher Wert<br>
 ɛ = Fehlerwert random besteht aus:<br>
+
+
+----
+# Slides
+![](imgs/2020-04-23-11-31-52.png)
+![](imgs/2020-04-23-11-32-19.png)
+![](imgs/2020-04-23-11-32-35.png)
+![](imgs/2020-04-23-11-33-55.png)
+
+Check diese [Notiz](./Lineare-Regression_0_Modelle.md)
