@@ -1,11 +1,28 @@
-# Supervised
-wenn die Daten gelabelt sind. Sprich man kann ein Modell aufsetzten und trainieren. Nachdem man die Predictions von dem erstellten Modell hat kann man diese gegen die Realität prüfen.
+# Supervised / überwachtes Lernen
+wenn die Daten gelabelt = Beschriftet sind. Sprich man kann ein Modell aufsetzten und trainieren. Nachdem man die Predictions von dem erstellten Modell hat kann man diese gegen die Realität prüfen.
+Trainiert ein Modell auf historischen gelabelten Daten. Sobald es trainiert ist kann es verwendet werden für ungelabelte Daten und damit kann man ein
+
+Kann sowohl Regressions als auch Klassifikationsfragen sein.
+
+Bei supervised Problemstellungen kann man in Train & Test splitten und die Qualität seines Modelle mit den [Evaluierungsmethoden](./0_Evaluationsmethoden.md) bewerten
 
 # Unsupervised
 wenn die Daten nicht gelabelt sind. Sprich man kann den Output des Modelles nicht gegen die Realität prüfen. (BSPW Cluster Analysis)
 
 # Semi-Supervised
-wenn die Daten nur zum Teil gelabelt sind. es gibt die Möglichkeit von den bekannten labels rückschlüsse auf die ungelabelten Daten zu schließen.(BSP Google-Drive Gesichtserkennung)
+wenn die Daten nur zum Teil gelabelt sind. es gibt die Möglichkeit von den bekannten labels rückschlüsse auf die ungelabelten Daten zu schließen.(BSP Google-Drive Gesichtserkennung).
+
+Der Algrithmus muss nach Mustern in den Daten suchen. Der Algorithmus sucht nach Subclustern => der Data-Scientist muss diese Cluster dann interpretieren
+
+# Reinforcement
+* Komponenten
+  * Agent
+  * Env
+  * Actions
+  * 
+
+Der Algorithmus trainiert sich in der Simulation und kann diese bewerten.
+Der Agent lernt den besten Umgang mit der Umwelt.
 
 ---
 Folien<br>

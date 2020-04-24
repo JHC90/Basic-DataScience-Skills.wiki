@@ -1,0 +1,48 @@
+# Evaluationsmethoden
+
+## Regression
+
+* MAE
+* MSE
+* RMSE
+
+Alle sind ein Maß für die Fragestellung:
+**Wie weit ist das Ergbnis im Durchschnitt vom richtigen kontinuierlichen Wert entfernt** 
+
+## Klassifikation
+* Accuracy | Treffergenauigkeit<br>
+  = Richitige Klassifizierung / Gesamtzahl der Samples
+* Recall | TrefferQuote
+* Precision | Genauigkeit
+
+Check [Confusion-Matrix](./Klassifikation_ConfusionMatrix.md)
+
+
+Welche die wichtigste Metrik ist, hängt vom Usecase ab
+
+
+## Evaluation von unsupervised
+Keine Labels => somit kein Vergleich
+
+* Clusterhomogenität
+* Rand-Index
+
+**Bsp für USL-Probleme**
+mit blosem auge kann man zuordnen, das sind die 
+![](imgs/2020-04-24-08-40-27.png)
+
+## Evaluation von Reinforcment
+Deutlich, da Auswertung bereits im training eingebaut...
+
+Wie gut erfüllt das Modell die Aufgabe??
+
+
+---
+# Slides
+Modell evaluation bei SL-Fragestllungen
+![](imgs/2020-04-24-08-25-44.png)
+
+ggf kann man noch das Hold-Out-Set einbauen => Validation Set
+![](imgs/2020-04-24-08-26-39.png)
+
+

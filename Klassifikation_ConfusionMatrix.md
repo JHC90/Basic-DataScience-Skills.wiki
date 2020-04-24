@@ -22,6 +22,7 @@ FN = Gesund eingestuft, der krank ist
 
 ![LogReg Vs lineare Reg](./imgs/logreg9.png)
 
+Accuracy
 
 <hr>
 
