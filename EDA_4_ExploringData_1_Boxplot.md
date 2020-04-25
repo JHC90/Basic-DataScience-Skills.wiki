@@ -1,5 +1,7 @@
 # Boxplot
-kann als indikator für die Imputation gewähltwerden. (bspw Titanic-Dataset: Impute das durchscnittliche Aler der Jeweiligen Klasse). Hierzu wird dann nochmals eine eigene Funktione geschrieben um den Klassendurchschnitt zu berechnen.
+kann als Indikator für die Imputation gewähltwerden. (bspw Titanic-Dataset: Impute das durchscnittliche Aler der Jeweiligen Klasse). Hierzu wird dann nochmals eine eigene Funktione geschrieben um den Klassendurchschnitt zu berechnen.
+[BspImplementierungTitanic](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/Model_Classification_Logistic_Regresseion.ipynb)
+
 
 
 

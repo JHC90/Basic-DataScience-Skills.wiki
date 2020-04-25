@@ -36,6 +36,11 @@ Deutlich, da Auswertung bereits im training eingebaut...
 
 Wie gut erfüllt das Modell die Aufgabe??
 
+## Evaluation Neuron
+
+Mit einer [Kostenfunktion](./NN_1_Costfunction.md) können wir messen, wie weit wir vom
+erwarteten Wert entfernt sind. => natürlich dann erweiterung in das Neuronale Netz hinein
+
 
 ---
 # Slides
