@@ -20,6 +20,12 @@ Check [Confusion-Matrix](./Klassifikation_ConfusionMatrix.md)
 
 Welche die wichtigste Metrik ist, hängt vom Usecase ab
 
+## Evaluation von Neuronalen Netzten
+NNs verfolgen die klassischen Ziele aus Regression / Klassifiaktion...somit können für die "Overall-implementierung" auch diese Methoden so verwendet werden.
+
+Innerhalb Neuronalen Netze wird versucht, durch die die Loss Function zu optimieren(minimieren). Ziel ist es mit jedem Update der Gewichte innerhalb der Epochen die Loss-Function so niedrig wie möglich zu gestalten. Dazu werden gezielt innerhalb der Backpropagation die entsprechend „fehlerhaften“ Neuronen adaptiert.
+
+
 
 ## Evaluation von unsupervised
 Keine Labels => somit kein Vergleich
