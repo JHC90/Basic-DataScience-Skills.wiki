@@ -19,6 +19,7 @@ klassisches Vorgehen bei der EDA. Der großteil der Funktionen wird in meinem [P
 * df.info()<br>
   Gibt kund was Kategorisch ist oder nicht => ggf OHE /DE
 * df.describe()
+* df.describe().transpose()
 * [Pairplott](./EDA_4_ExploringData_9_Pairplots.md)
 * [Frequency-Table / Distribution Plot](./EDA_4_ExploringData_2_FrequencyTableHistogram.md)
 * [Count-Plot](https://github.com/JHC90/PrivatePythonCheats/blob/master/Packete/Packet_Visualisierung_Seaborn.ipynb)

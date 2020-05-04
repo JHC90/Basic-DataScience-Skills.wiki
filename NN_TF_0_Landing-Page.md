@@ -16,13 +16,22 @@
 * [Operation](./NN_TF_5_Operationen.md)
 
 
-## Schritte beim Erstellen eines TF-NNs
-1. Erstelle Tensoren
-2. Erstelle Operatoren
-3. Baue Graphen(Tensoren & Operatoren zusammen)
-4. Initiere Session
-5. Daten einlesen und einen Output erzeugen
-6. Danach kann  die [KostenFunktion](./NN_1_Costfunction.md) hinzufügehinzugefügt werden um ein Modell zu trainieren um die Parameter zu optimieren.
+## Schritte Extended beim Erstellen eines TF-NNs""
+[BSP](./)
+1. GGF splite in Btches
+2. Erstelle Tensoren
+   1. Variablen
+   2. Platzhalter
+3. Erstelle Operatoren
+4. Baue Graphen(Tensoren & Operatoren zusammen)
+5. Definiere Loss-Function  
+6. Definiere Optimizer
+7. Initialisiere Variablen   
+8. Initialisiere Session
+9. Daten einlesen und einen Output erzeugen = Session
+   1. Érstelle das Training unter der Bedingung der BatchSIZE
+   2.  Érstelle das Training unter der Bedingung der BatchANZAHL
+10. Danach kann  die [KostenFunktion](./NN_1_Costfunction.md) hinzufügehinzugefügt werden um ein Modell zu trainieren um die Parameter zu optimieren.
 
 
 ## Extended Namings
