@@ -26,6 +26,10 @@ Wie oben geschildert können Neuronen über die Synapsen an dem Axon und Dendrit
 **Lernen biologischer Nervensysteme**
 „Synapsen übertragen nicht nur elektrische Signale von einer Nervenzelle zur nächsten, sie können die Intensität des Signals auch verstärken oder abschwächen. Diese sogenannte synaptische Plastizität ist die Grundlage von Lernen und Gedächtnis“ (Max-Plank-Institut, SYNAPTISCHE PLASTIZITÄT - WIE DAS GEHIRN LERNT). Konkret bedeutet dies das, wenn ein biologisches Individuum einen Vorgang (gleich ob kognitiver oder motorischer Art) übt, währenddessen die entsprechenden Synapsen und somit der nachgelagerte Zellkern häufiger getriggert werden. Durch diese frequente Reizung lassen diese Neuronen, durch das Üben und somit häufigere Nutzung der entsprechenden Synapse und Nervenzelle, ein Signal schneller durch das Neuron „passieren“. Dieses Phänomen nennt man Langzeitpotenzierung. Lernen findet somit in den Synapsen und dem Zellkern statt und bewirkt das Impulse effizienter von einem Neuron zum nächsten übertragen werden. 
 
+## The Human Brain
+
+![](imgs/2020-05-09-08-00-30.png)
+
 
 <hr>
 <hr>

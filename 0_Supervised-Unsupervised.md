@@ -24,6 +24,11 @@ Der Algrithmus muss nach Mustern in den Daten suchen. Der Algorithmus sucht nach
 Der Algorithmus trainiert sich in der Simulation und kann diese bewerten.
 Der Agent lernt den besten Umgang mit der Umwelt.
 
+Instead of training data we need a score function that delivers a signal for success and failure 
+- e.g. neural network learns to control a game avatar
+- e.g. robot learns to grab a bag from a container full of bags. Experiments can only be executed in simulation, not in physical world. 
+- e.g. robot learns to handle rubik's cube
+
 ---
 Folien<br>
 **Überblick:**

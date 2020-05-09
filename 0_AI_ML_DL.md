@@ -12,5 +12,24 @@ Im Gegensatz zum Deep-Learning kann im Machine-Learning ein Mensch in die Datena
 ## Deep-Learning (DL)
 DL ist die ein Teilbereich des ML. Hierbei werden Muster aus Datensätze mithilfe von Neuronalen Netzwerken extrahiert. (Konkret liegt ein DL-NN vor sobald, ein hidden Layer im System vorliegt => Sprich ein Single-Layer Preceptrton ist noch kein DL, aber sobald wir input, hidden und Output Layer haben liegt ein DL Vor => Identifier für ein DL ist der Hidden-Layer) Neuronale Netze wiederum basieren auf der Funktionsweise des biologischen Nervensystems. Somit kann der Prozess des Lernens automatisiert werden. Neuronale Netze adaptieren die eigenen Parameter (Gewichte) während des Lernvorgangs, dem sogenannten „Trainings“. Diese entstehenden Modelle werden anschließend in der Verwendung Neuronaler Netze für die Prognose verwendet.
  
-Der Kern der vorliegenden Arbeit befasst sich mit dem Thema Neuronale Netze und im Speziellen mit Convolutional Neuronal Networks (CNN). CNN ist ein Vertreter des Deep-Learning. Mit diesem Setup bietet sich grundsätzlich die Analyse von Bilddaten an.	
-Im praktischen Teil werden zu den Beispiel-Datensätzen MNIST und CIFAR10 entsprechend zunächst Multilayer-Perzeptrone und anschließend CNNs aufgebaut. 
+Deep Learning  wird häufig ab der Integration eines hidden-Layer definiert.
+Somit ist ein SingleLayer Network noch nicht "deep"
+
+## Venn-Diagramm
+Für die Einordnung was Data-Science eigentlich tut:
+![](imgs/2020-05-08-10-45-01.png)
+
+## AI im Kontext Datascience
+![](imgs/2020-05-09-08-02-39.png)
+
+[Erklärung Venn-Diagramm](http://drewconway.com/zia/2013/3/26/the-data-science-venn-diagram)
+
+## AI-Limitation 
+- Moore’s Law➢CPU power still grows at exponential rateData
+- available data double every two yearsAlgorithms
+- major improvements in the last decadeFunding
+- highest funding rate for AI in historyOpen Source
+- latest technology available open source
+
+# Definition Intelligenz
+![](imgs/2020-05-09-07-59-03.png)
