@@ -3,7 +3,7 @@
 
 - Single-Layer / Single  MLP
 
-- CNN
+- [CNN](./0_NN_Modelle.md)
 - 
 
 - GAN(Generative networks)

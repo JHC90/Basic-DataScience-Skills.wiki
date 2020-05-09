@@ -1,5 +1,7 @@
 # Lineare Regression Basics
 
+![](imgs/2020-05-09-10-21-49.png)
+
 
 <i>ˆf</i>(x) +  ɛ​ = Ŷ<br>
 
@@ -22,3 +24,7 @@ Check diese [Notiz](./Lineare-Regression_0_Modelle.md)
 Vorgehen
 1. [EDA](./EDA_Landingpage.md)
 2. [Train / Test-Split](./)
+
+## Bsp
+
+![](imgs/2020-05-09-10-22-33.png)

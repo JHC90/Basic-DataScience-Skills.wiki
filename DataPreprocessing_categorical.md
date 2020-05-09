@@ -7,4 +7,10 @@ A) [Pandas Dummy encoder](https://github.com/JHC90/PrivatePythonCheats/blob/mast
 
 B) Sklearn One Hot Encoder
 
+**BSP OneHotEncoding**
+![](imgs/2020-05-09-11-06-25.png)
+
+
+https://medium.com/@contactsunny/label-encoder-vs-one-hot-encoder-in-machine-learning-3fc273365621
+
 

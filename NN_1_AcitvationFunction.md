@@ -46,3 +46,8 @@ wir uns auf diese beiden konzentrieren.
 Deep-Learning-Libraries haben diese für uns eingebaut, so dass wir
 uns keine Sorgen machen müssen, sie manuell zu implementieren.
 <hr>
+
+**Activation**
+![](imgs/2020-05-09-10-34-22.png)
+
+https://towardsdatascience.com/complete-guide-of-activation-functions-34076e95d044

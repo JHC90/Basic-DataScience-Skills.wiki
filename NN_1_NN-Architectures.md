@@ -90,3 +90,29 @@ Wie bereits einleitend erwähnt, sind die Ziele des Deep-Learning entweder inner
 Somit bieten Neuronal- & Deep-Networks durch das charakteristische Konzept des Lernens eine „andere“ Herangehensweise an die genannten Problemstellungen als die Algorithmen des Machine-Learnings. 
 
 
+# Unterscheidung Feed-Froward Backpropagation und RNN
+
+**Feed-Forward RNN**
+![](imgs/2020-05-09-10-31-56.png)
+
+**Forwardpropagation**
+![](imgs/2020-05-09-10-32-14.png)
+https://www.kdnuggets.com/2018/04/
+
+**Backpropagation**
+![](imgs/2020-05-09-10-45-49.png)
+
+
+# BSP Run eines Perceptron
+![](imgs/2020-05-09-10-33-25.png)
+
+
+
+**Activation**
+![](imgs/2020-05-09-10-44-45.png)
+
+
+
+
+
+

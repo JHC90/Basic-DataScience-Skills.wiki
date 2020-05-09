@@ -1,8 +1,14 @@
 # RNN
 
 Wir haben Neuronale Netze verwendet, um [Klassifizierungs- und
-Regressionsprobleme(https://github.com/JHC90/Basic-DataScience-Skills/blob/master/NN_NeuronaleNetze_Tensorflow.ipynb)] zu lösen, aber wir haben noch nicht gesehen, wie
-Neuronale Netze mit Sequenzinformationen umgehen können.
+Regressionsprobleme](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/NN_NeuronaleNetze_Tensorflow.ipynb) zu lösen, aber wir haben noch nicht gesehen, wie
+Neuronale Netze mit Sequenzinformationen(=~Zeitreihen) umgehen können.
+
+![](imgs/2020-05-09-11-50-13.png)
+
+![](imgs/2020-05-09-11-50-31.png)
+
+![](imgs/2020-05-09-11-51-18.png)
 
 
 ## BSP für Sequenzen
@@ -127,6 +133,8 @@ Output von t-1 mittels aktivierungsfunkition zu t => dieser "t"-Output wird auch
 Vergelich LSTM Zelle zu RNN
 
 ---
+# Erklärung LSTM1:
+
 Schnittpunkt zu RNN:
 ![](imgs/2020-05-04-15-59-27.png)
 
@@ -200,3 +208,20 @@ Hat die Zustände der Vorherigen Zellen inkludiert
 Wurde 2014 eingeführt
 * kombiniert das Vergessen und erinnern in einen => update state
 * Wesentlich einfacher => häufiger als LSTM in Verwendung
+ 
+ ---
+ ---
+ ---
+ # Erklärung LSTM2:
+ ![](imgs/2020-05-09-11-55-00.png)
+![](imgs/2020-05-09-11-55-17.png)
+![](imgs/2020-05-09-11-55-46.png)
+---
+
+# Application of RNN / LSTM
+
+![](imgs/2020-05-09-11-51-59.png)
+
+![](imgs/2020-05-09-11-51-50.png)
+
+![](imgs/2020-05-09-11-56-29.png)

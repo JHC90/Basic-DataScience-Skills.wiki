@@ -29,6 +29,8 @@ Wie oben geschildert können Neuronen über die Synapsen an dem Axon und Dendrit
 ## The Human Brain
 
 ![](imgs/2020-05-09-08-00-30.png)
+![](imgs/2020-05-09-10-26-20.png)
+![](imgs/2020-05-09-10-26-55.png)
 
 
 <hr>
@@ -119,9 +121,11 @@ Diese Formel kann jetzt gut in einer Programmiersprache dargestellt werden
 **Hier eine Wissenschaftliche Darstellung des oberen OneLayerPerceptron**<br>
 Diese Beschreibung stammt aus meiner Seminararbeit
 
-
-
 ![](imgs/2020-04-25-10-02-38.png)
+
+Input values X come from other neurons and are multiplied with a weight value W. The core sums up all weighted X values and applies a non-linear activation function A. The resulting value is sent out as Y value to other neuron inputs. Function is very similar to a logistic regression function if the activation function is the sigmoid function.
+
+---
 
 Die gerichteten Bestandteile eines Perzeptron-Neuronalen-Netzwerks lauten wie folgt:
 a)	Input-Layer
