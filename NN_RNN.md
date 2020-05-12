@@ -3,6 +3,8 @@
 Wir haben Neuronale Netze verwendet, um [Klassifizierungs- und
 Regressionsprobleme](https://github.com/JHC90/Basic-DataScience-Skills/blob/master/NN_NeuronaleNetze_Tensorflow.ipynb) zu lösen, aber wir haben noch nicht gesehen, wie
 Neuronale Netze mit Sequenzinformationen(=~Zeitreihen) umgehen können.
+RNN-Short-Dirty.
+The learning algorithm then determines whether the history context plays a role or not. Vorgehen wie bei jedem NN 
 
 ![](imgs/2020-05-09-11-50-13.png)
 

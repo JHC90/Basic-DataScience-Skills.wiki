@@ -32,4 +32,3 @@ klassisches Vorgehen bei der EDA. Der großteil der Funktionen wird in meinem [P
 * [Hexagonal-Binning]()
 * [Contour-Plot]()
 * [Violin-Plot]()
-* 

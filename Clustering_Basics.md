@@ -12,3 +12,5 @@ Identifikation identischer/Homogener Datengruppen => unsupervised Learning.
 K-Mean => via Distanz (euklid bzw Manhatten)<br>
 Hierarchisches Clustern<br>
 
+![](imgs/2020-05-11-10-46-30.png)
+

@@ -34,6 +34,9 @@ Progress in medicine
 ![](imgs/2020-05-09-09-41-08.png)
 ![](imgs/2020-05-09-09-54-20.png)
 ![](imgs/2020-05-09-09-55-10.png)
+
+Check out alle [*Robotics-Einträge*]()
+
 **Predictive Maintainance**
 ![](imgs/2020-05-09-09-41-35.png)
 https://www.infoq.com/articles/machine-learning-techniques-predictive-maintenance/
