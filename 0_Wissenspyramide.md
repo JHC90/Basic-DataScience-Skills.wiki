@@ -16,3 +16,7 @@ Die Wissenspyradmide ist ein Modell zur Darstellung der Entstehung von Wissen. D
 
 ## Weisheit
 ![](imgs/2020-05-18-16-08-27.png)
+
+
+## Data-Driven-Decision Making
+![](imgs/2020-05-18-16-56-26.png)
