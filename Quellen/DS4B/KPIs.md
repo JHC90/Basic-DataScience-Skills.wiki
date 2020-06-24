@@ -10,6 +10,8 @@ Der Begriff Key-Performance-Indicator (KPI) bzw. Leistungskennzahl bezeichnet in
 Kpis können zusammengefasst bzw auch verglichen werden 
 ![](imgs/2020-06-17-10-30-38.png)
 
+![](imgs/2020-06-19-09-29-50.png)
+
 ### Sales
 sales/revenue
 sales/revenue by product

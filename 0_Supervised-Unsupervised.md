@@ -1,4 +1,11 @@
+# Supervised & Unsupervised Learning
+
+![](imgs/2020-06-17-11-35-13.png)
+
 # Supervised / überwachtes Lernen
+
+
+![](imgs/2020-06-17-11-36-33.png)
 wenn die Daten gelabelt = Beschriftet sind. Sprich man kann ein Modell aufsetzten und trainieren. Nachdem man die Predictions von dem erstellten Modell hat kann man diese gegen die Realität prüfen.
 Trainiert ein Modell auf historischen gelabelten Daten. Sobald es trainiert ist kann es verwendet werden für ungelabelte Daten und damit kann man ein
 

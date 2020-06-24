@@ -10,9 +10,9 @@
   - [2.1. Def1](#21-def1)
   - [2.2. Def 2](#22-def-2)
 - [3. data science](#3-data-science)
-  - [process mining](#process-mining)
-  - [3.1. Def 1](#31-def-1)
-  - [3.2. Def 2](#32-def-2)
+- [4. process mining](#4-process-mining)
+  - [4.1. Def 1](#41-def-1)
+  - [4.2. Def 2](#42-def-2)
 
 <!-- /TOC -->
 
@@ -57,15 +57,23 @@ Mindmap der Strukturierung der Begriffe zumindest im Franzmann Konext.
 ## 2.2. Def 2
 > the process of using special software to look at large amounts of computer data in order to find out useful information, for example what types of product a company's customers buy
 
+> Business and Data UnderstandingDer Begriff Data Miningto mine forheißt schürfen nach▼Data Mining :=nichttriviales, automatischesSchürfen nach Wissen in Massendatenwobei meist Data Warehouses als Datenlieferanten dienen
+
+
+> steht als Synonym für „Datenmustererkennung“nichttrivial: mit komplexen Methoden aus KI und Statistik (statt der herkömmlichen Datenbankwerkzeug und nicht nur mit SQL, OLAP und Berichtsgeneratoren)Massendaten: z.B. Daten über Prospekt-Empfänger, oder aus Direct Mailing Kampagne (Analyseziel dann Vorhersage jener Adressaten, die positiv auf Kampagne reagieren
 # 3. data science
 ![](imgs/2020-06-17-10-18-28.png)
 
 > Data science means doing analytics work that, for one reason or another requires a substantial amount of software engineering skills
 
- ## process mining
-
-## 3.1. Def 1
+# 4. process mining
+![](imgs/2020-06-17-12-00-31.png)
+## 4.1. Def 1
  > Process mining is a family of techniques in the field of process management that support the analysis of business processes based on event logs. During process mining, specialized data mining algorithms are applied to event log data in order to identify trends, patterns and details contained in event logs recorded by an information system
 
-## 3.2. Def 2
+## 4.2. Def 2
 > Process mining techniques allow for extracting information from event logs. For example, the audit trails of a workflow management system or the transaction logs of an enterprise resource planning system can be used to discover models describing processes, organizations, and products”
+
+![](imgs/2020-06-17-12-01-03.png)
+![](imgs/2020-06-17-12-01-27.png)
+![](imgs/2020-06-17-12-03-56.png)

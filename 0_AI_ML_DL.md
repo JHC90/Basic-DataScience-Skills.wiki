@@ -2,6 +2,8 @@
 
 ![](imgs/2020-04-25-09-49-38.png)
 
+![](imgs/2020-06-17-11-33-19.png)
+
 
 Die obenstehende Grafik veranschaulicht die Entwicklung der Begriffe anhand der zeitlichen Historie.
 ## Artificial Intelligence (AI / KI)
