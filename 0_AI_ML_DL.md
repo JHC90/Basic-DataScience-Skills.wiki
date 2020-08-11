@@ -7,6 +7,8 @@
 
 Die obenstehende Grafik veranschaulicht die Entwicklung der Begriffe anhand der zeitlichen Historie.
 ## Artificial Intelligence (AI / KI)
+solve problems, usually done by humans
+
 AI / KI zielt darauf ab menschliches Verhalten durch Verwendung der Gesetze aus der Logiklehre, den Entscheidungsbäumen und den Konditionalverzweigungen zu imitieren. Berühmte Beispiele sind IBM’s Deep Blue (Schachautomatisierung| Schlug im Jahr 1996 den damaligen Weltmeister Garry Kasparov) oder Googles AlphaGo, welches ausschließlich für die Automatisierung des Spiels Go dient, und ebenfalls erfolgreiche Go-Titel-Inhaber schlug. Der Unterschied der beiden Technologien lag darin, dass IBM’s Deep Blue jeden weiteren möglichen Spielzug im Laufe eines Schachspiels „brute-forcte“. Dieser „einfache“ Ansatz war jedoch durch die höhere Komplexität des Spieles Go nicht in dieses übertragbar. Die „Intelligenz“ von Alpha Go liegt in der Art wie das Spiel gelernt wurde. Hierbei wurde ein Reinformen-Algorithmus implementiert, in welchem Alpha-Go lernte Go effizient zu spielen. 
 ## Machine-Learning (ML)
 ML bietet für ein System die Möglichkeit aus bestehenden Daten zu lernen, ohne explizit auf den möglichen Output hin programmiert zu sein. Dabei werden die Vorgehensweise der Algorithmik praktisch implementiert. 
@@ -35,3 +37,12 @@ Für die Einordnung was Data-Science eigentlich tut:
 
 # Definition Intelligenz
 ![](imgs/2020-05-09-07-59-03.png)
+
+**7 areas of ai (1955)**
+1. Simulating higher funtions of the human brain
+2. Programming a computer to use gerneral language
+3. Arranging hypothetical nuerons in a manner so that they can afford concepts
+4. A way to dermine and measuer Problem complexity
+5. self improvmenet
+6. Abstraction: Defined as the quality of dealing with ideas rather than events
+7. Randomness and creativity

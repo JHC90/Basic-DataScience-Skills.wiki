@@ -78,12 +78,25 @@ https://www.cambridgeconsultants.com/insights/vlog/ai-and-future-agriculture
 **AI in medicine in public administration**
 ![](imgs/2020-05-09-09-51-10.png)
 
+**AI-Examples**
+- Machine-Learning
+- CV
+- NLP
+- Robotics
+- Knowledge Management
+
+- Strong AI = How Brain works
+    - like human reasoning
+    - Google Deep-Learning
+- Weak AI = Simulates how HUman works
 
 # Level of AI
 
 ![](imgs/2020-05-09-09-03-07.png)
 https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html
 https://www.alexanderthamm.com/de/blog/anwendungsfaelle-machine-learning-in-der-industrie-4-0/
+
+
 
 
 

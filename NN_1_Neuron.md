@@ -40,6 +40,8 @@ Wie oben geschildert können Neuronen über die Synapsen an dem Axon und Dendrit
 ## Übergang von biologischem zu technischem NN
 Auf Basis des Grundverständnisses biologischer Netzwerke werden nachfolgend technische Neuronale Netzwerke betrachtet. Der Transfer des zuvor gewählten Beispiels - der Beschreibung der Funktionsweise eines einzelnen biologischen Neurons - in das technische Umfeld, lässt das „einfachste“ Perzeptron-Neuronale-Netzwerk entstehen. Die weitere Ausarbeitung und somit folgende Erklärung befasst sich mit der Annahme von einem Supervised-Learning Ansatz. Die anschließende praktische Ausarbeitung verwendet das in den vorliegenden Kapiteln beschriebene Setup.
 
+![](imgs/2020-07-07-08-47-31.png)
+
 <hr>
 <hr>
 <hr>

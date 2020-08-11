@@ -1,0 +1,13 @@
+
+Machine learning problem framing
+
+We have talked about a concise description of a machine learning project proposal. Please refer to the slide in the part III (page 8: Machine learning problem framing) as a template for your concept work.
+
+
+1) Select a real-world problem from your domain of knowledge
+
+2) Go through the questions of the problem framing template and develop answers with respect to your selected problem
+
+3) Create a concept document with the found answers
+
+4) Upload the concept document in the learning platform as PDF
