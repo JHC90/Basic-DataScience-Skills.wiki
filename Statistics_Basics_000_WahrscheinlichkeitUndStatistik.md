@@ -1,5 +1,8 @@
 # Wahrscheinlichkeit und Statistik
 
+![](imgs/2020-10-09-11-16-39.png)
+Stochastik ist der Überbegriff für die Kombination aus Statistik und Wahrscheinlichkeitstheorie
+
 ## Statistik
 “was kann ich über eine Population wissen, wenn es mir nicht möglich ist, jedes Mitglied zu erreichen? Statistik ist die Anwendung dessen von dem was wir wissen auf das
 was wir wissen wollen

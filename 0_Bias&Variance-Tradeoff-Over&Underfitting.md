@@ -3,7 +3,13 @@
 expected test(MSE) = Bias² +Variance von f(x) + variance(ɛ) 
 
 **Bias²**<br>
-Fehler wenn man ein zu einfachen Algorithmus auf ein dafür zu komplex Problem loslässt. Ergo ist der Bias ein systemtischer Fehler der gewählten Methode. Modell kann den Trend nicht erfassen. BSP lineare regression mit nicht linearer Problemstellung. => Underfitting
+Fehler wenn man ein zu einfachen Algorithmus auf ein dafür zu komplex Problem loslässt. Ergo ist der Bias ein systemtischer Fehler der gewählten Methode. Modell kann den Trend nicht erfassen. 
+BSP lineare regression mit nicht linearer Problemstellung. => Underfitting
+
+# Underfitting
+Problem wird nicht erkannt, Overfitting = modell wird zu stark an den Trainingsdaten erlernt
+
+
 
 
 **Variance von f(x)**<br>
@@ -88,8 +94,10 @@ Ziel ist es das Minimum an den Test-Daten zu finden.
 
 ![](imgs/2020-04-23-18-11-11.png)
 
-ziel ist es soweit komplexität reinbrauen, bis man das Minimum im Test-Data trifft. Das macht man in dem man solange Komplexität hinzufügt und an den Testdaten austestet, bis der Fehlerwert gemessen an [MAE /MSE /RMSE ](./Lineare-Regression_4_MeasureQuality_MSE_RMSE.md) oder Der Accuracy  oder whatever auf ein Minimum reduziert ist.
+ziel ist es soweit komplexität reinbrauen, bis man das Minimum im Test-Data trifft. Das macht man in dem man solange Komplexität hinzufügt und an den Testdaten austestet, bis der Fehlerwert gemessen an [MAE /MSE /RMSE ](./Lineare-Regression_4_MeasureQuality_MSE_RMSE.md) oder Der Accuracy  oder whatever auf ein Minimum reduziert ist. Die kunst ist fürh genug aufzuhören = Early Stopping
 
 <hr>
 
+Ein hoher Fehler sowohl bei den Trainings-Daten als auch bei den Test-Daten deutet auf undefitting hin
+Ein hoher Fehler  bei den Test-Daten aber nicht bei den Trainings-Daten deutet auf overfitting hin
 ![](imgs/2020-05-09-11-35-13.png)

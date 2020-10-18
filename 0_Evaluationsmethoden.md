@@ -1,5 +1,14 @@
 # Evaluationsmethoden
 
+Es gibt unterschiedliche Fehlerfunktionen (diese sollen optimiert werden). Abhängig von Art der Aufgabenstellung:
+
+![](imgs/2020-10-06-10-08-21.png)
+
+## Gedanke zu Fehlerfunktionen
+![](imgs/2020-10-06-10-08-48.png)
+
+Unterscheidung von lokalen und gloablen Minima, man sucht nach dem globalen Minima... daher random search bei
+
 ## Regression
 
 * MAE

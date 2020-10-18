@@ -20,3 +20,8 @@ In einer kontinuierlichen Verteilung ist die Fläche unter der Wahrscheinlichkei
 1. Normalverteilung
 2. ExponentialVerteilung
 3. Betaverteilung
+
+
+#
+Diskret = endlich
+Konitiuierlich = unendlich

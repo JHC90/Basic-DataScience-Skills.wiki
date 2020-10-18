@@ -6,14 +6,7 @@ Link to source in picture bellow:
 
 
 
-<!-- TOC -->
-
-- [In which year was the first AI conference?](#in-which-year-was-the-first-ai-conference)
-- [What are the five important aspects of AI according to J. Copeland in the video?](#what-are-the-five-important-aspects-of-ai-according-to-j-copeland-in-the-video)
-- [What is machine learning?](#what-is-machine-learning)
-- [Notes](#notes)
-
-<!-- /TOC -->
+<!-- TOC -->autoauto- [In which year was the first AI conference?](#in-which-year-was-the-first-ai-conference)auto- [What are the five important aspects of AI according to J. Copeland in the video?](#what-are-the-five-important-aspects-of-ai-according-to-j-copeland-in-the-video)auto- [What is machine learning?](#what-is-machine-learning)auto- [Notes](#notes)autoauto<!-- /TOC -->
 
 
 
@@ -68,6 +61,8 @@ According to the slides of the lecture ML is the overlapping of the Computer-Hac
   - Knowledge extraction
   - document summary
   - Translations
+  - Spracherkennung
+  - Texterkennung
 - Robotics
 - Pattern Recognition
 - Knowledge Management
@@ -76,6 +71,15 @@ According to the slides of the lecture ML is the overlapping of the Computer-Hac
   - Movie
   - Pictures
 - Search machines
+- Mustererkennung
+  - Networking
+- vorhersagen = Predictions
+  - Financial Markets
+  - Produktion
+  - Absätze
+  - Abiturnoten von Schülern
+  - Strompreisentwicklung
+- Fraud Detection
 
 **Types of AI Aproaches**
 - Strong AI

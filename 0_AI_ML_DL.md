@@ -1,5 +1,16 @@
-# Terminologie Abgrenzung
+<h1>Terminologie Abgrenzung</h1>
 
+## Mathematik
+Mathematik ist die Basis für Datascience, neben den Hacking und Programmierungsskills.
+
+Es geht in vielen Themn um die Mathematikgebiete:
+- Differential-Rechnung
+- Lineare Algebra
+- Statistik
+
+
+
+# DS- Termniologi Abgrenzung
 ![](imgs/2020-04-25-09-49-38.png)
 
 ![](imgs/2020-06-17-11-33-19.png)
@@ -13,15 +24,31 @@ AI / KI zielt darauf ab menschliches Verhalten durch Verwendung der Gesetze aus 
 ## Machine-Learning (ML)
 ML bietet für ein System die Möglichkeit aus bestehenden Daten zu lernen, ohne explizit auf den möglichen Output hin programmiert zu sein. Dabei werden die Vorgehensweise der Algorithmik praktisch implementiert. 
 Im Gegensatz zum Deep-Learning kann im Machine-Learning ein Mensch in die Datenanalyse (noch) eingreifen. 
+Mögliche Maschine-Learning Aufteilung:
+![](imgs/2020-10-06-08-43-30.png)
+
 ## Deep-Learning (DL)
 DL ist die ein Teilbereich des ML. Hierbei werden Muster aus Datensätze mithilfe von Neuronalen Netzwerken extrahiert. (Konkret liegt ein DL-NN vor sobald, ein hidden Layer im System vorliegt => Sprich ein Single-Layer Preceptrton ist noch kein DL, aber sobald wir input, hidden und Output Layer haben liegt ein DL Vor => Identifier für ein DL ist der Hidden-Layer) Neuronale Netze wiederum basieren auf der Funktionsweise des biologischen Nervensystems. Somit kann der Prozess des Lernens automatisiert werden. Neuronale Netze adaptieren die eigenen Parameter (Gewichte) während des Lernvorgangs, dem sogenannten „Trainings“. Diese entstehenden Modelle werden anschließend in der Verwendung Neuronaler Netze für die Prognose verwendet.
+
+Wichitg bei DL == NN ist es eine Erweiterung der Lineren Regression
  
 Deep Learning  wird häufig ab der Integration eines hidden-Layer definiert.
 Somit ist ein SingleLayer Network noch nicht "deep"
 
+Anglehnt an die Funktionsweise des menschlichen Gehirns, kann soowhl für Regression als auch für Klassifikationsfragestellungen verwendet werden. 
+
 ## Venn-Diagramm
 Für die Einordnung was Data-Science eigentlich tut:
 ![](imgs/2020-05-08-10-45-01.png)
+
+
+![](imgs/2020-10-06-10-27-48.png)
+
+Meist gesuchteste Personen = Data-Scienisten
+
+Rolle von Mathe im DS Kontext
+
+![](imgs/2020-10-06-10-39-00.png)
 
 ## AI im Kontext Datascience
 ![](imgs/2020-05-09-08-02-39.png)
